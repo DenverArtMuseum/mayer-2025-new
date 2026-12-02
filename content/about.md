@@ -1,7 +1,7 @@
 ---
 title: About
 layout: page
-order: 900
+order: 950
 outputs:
   - html
 ---

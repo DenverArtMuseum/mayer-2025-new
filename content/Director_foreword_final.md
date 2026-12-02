@@ -1,6 +1,6 @@
 ---
 title: "Director’s Foreword"
-layout: essay
+layout: splash
 order: 100
 contributor:
     - id: cheinrich
