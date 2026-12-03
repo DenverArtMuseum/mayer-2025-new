@@ -191,7 +191,7 @@ It’s been a pleasure to share with you. *Gracias*.
 
 [^3]: Asociación Femenina para el Desarrollo de Sacatepéquez (AFEDES) and Aura Cumes. *Nuestros Tejidos Son Los Libros Que La Colonía No Pudo Quemar: El Camino Del Movimiento Nacional de Tejedoras Mayas de Guatemala*. Scatepéquez: Asociación Femenina para el Desarrollo de Sacatepéquez, 2020.
 
-[^4]: "Iniciativa que dispone probar Ley para la Protección de la Propiedad Intelectual Colectiva sobre los Textiles e Indumentaria de los Pueblos y Comunidades Indígenas de Guatemala”, Iniciativa 6136 (2022). <https://www.congreso.gob.gt/detalle_pdf/iniciativas/3125>.
+[^4]: "Iniciativa que dispone probar Ley para la Protección de la Propiedad Intelectual Colectiva sobre los Textiles e Indumentaria de los Pueblos y Comunidades Indígenas de Guatemala”, Iniciativa 6136 (2022). [https://www.congreso.gob.gt/detalle_pdf/iniciativas/3125](https://www.congreso.gob.gt/detalle_pdf/iniciativas/3125).
 
 [^5]: poem
 

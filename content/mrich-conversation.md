@@ -204,7 +204,7 @@ Rich: And I thank Rosemary Joyce for inspiring all of us! Thank you.
 
 [^3]: Elizabeth M. Brumfiel, “Figurines and the Aztec State: Testing the Effectiveness of Ideological Domination,” in *Gender and Archaeology*, ed. Rita P. Wright (University of Pennsylvania Press, 1996), 143–166.
 
-[^4]: Bridget Alex, “Jungle Realm of the Snake Queens,” *Archaeology Magazine*, January/February 2023. <https://archaeology.org/issues/january-february-2023/features/maya-snake-queens/>.
+[^4]: Bridget Alex, “Jungle Realm of the Snake Queens,” *Archaeology Magazine*, January/February 2023. [https://archaeology.org/issues/january-february-2023/features/maya-snake-queens/](https://archaeology.org/issues/january-february-2023/features/maya-snake-queens/).
 
 [^5]: Verónica A. Vázquez López, “Dinastías, Linajes y Casas: Las Unidades Sociales Mayas En El Ámbito Político de Los Kanu’l En El Clásico Tardío,” (PhD diss., Universidad Nacional Autónoma de Mexico, 2015).
 

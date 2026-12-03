@@ -6,7 +6,7 @@ order: 900
 
 Ak'abal, Humberto. “Oído en el mercado/Overheard in the Market.” In *If Today Were Tomorrow: Poems*. Translated by Michael Bazzett. Milkweed Editions, 2024.
 
-Anderson, Sonja. “Centuries-Old Maya Beekeeping Tools Unearthed in Mexico.” *Smithsonian Magazine*, May 23, 2024. <https://www.smithsonianmag.com/smart-news/centuries-old-maya-beekeeping-tools-unearthed-mexico-180984405/>.
+Anderson, Sonja. “Centuries-Old Maya Beekeeping Tools Unearthed in Mexico.” *Smithsonian Magazine*, May 23, 2024. [https://www.smithsonianmag.com/smart-news/centuries-old-maya-beekeeping-tools-unearthed-mexico-180984405/](https://www.smithsonianmag.com/smart-news/centuries-old-maya-beekeeping-tools-unearthed-mexico-180984405/).
 
 Arana Xajilá, Francisco Hernández, and Francisco Díaz Gebuta Quej. *The Annals of the Cakchiquels*. Edited by Daniel G. Brinton. Brinton’s Library of Aboriginal American Literature 6. D. G. Brinton, 1885.
 
@@ -16,21 +16,21 @@ Ardren, Traci. “Strange and Familiar Queens at Maya Royal Courts.” In *Faces
 
 Ardren, Traci. “Studies of Gender in the Prehispanic Americas.” *Journal of Archaeological Research* 16, no. 1 (2008): 1–35.
 
-Arte al Día. “Proyectos Ultravioleta Exhibits Rios de Gente (Rivers of People).” Accessed December 4, 2025. <https://www.artealdia.com/Galleries/proyectos-ultravioleta-exhibits-rios-de-gente-rivers-of-people>.
+Arte al Día. “Proyectos Ultravioleta Exhibits Rios de Gente (Rivers of People).” Accessed December 4, 2025. [https://www.artealdia.com/Galleries/proyectos-ultravioleta-exhibits-rios-de-gente-rivers-of-people](https://www.artealdia.com/Galleries/proyectos-ultravioleta-exhibits-rios-de-gente-rivers-of-people).
 
 Ayora-Talavera, Sofía. “The Mayan Solar.” In *The Dusk of Design: Exploring Multidisciplinary Approaches and Evolutionary Biology in Architecture*. Edited by José Antonio Lara-Hernández et al. Springer, 2025.
 
-Barouti, Tina. “Sik′inik chukojol cholaj, chukojol nïm taq jay/Gritos: Voces entre surcos, entre edificios at LaPau Gallery.” *Contemporary Art Review Los Angeles*, October 25, 2023. <https://contemporaryartreview.la/sikinik-chukojol-cholaj-chukojol-nim-taq-jay-gritos-voces-entre-surcos-entre-edificios-at-lapau-gallery/>.
+Barouti, Tina. “Sik′inik chukojol cholaj, chukojol nïm taq jay/Gritos: Voces entre surcos, entre edificios at LaPau Gallery.” *Contemporary Art Review Los Angeles*, October 25, 2023. [https://contemporaryartreview.la/sikinik-chukojol-cholaj-chukojol-nim-taq-jay-gritos-voces-entre-surcos-entre-edificios-at-lapau-gallery/](https://contemporaryartreview.la/sikinik-chukojol-cholaj-chukojol-nim-taq-jay-gritos-voces-entre-surcos-entre-edificios-at-lapau-gallery/).
 
 Barrios, Edy, et al. “Rio Amarillo’s Temazcal: Fertility, Toads, and Childbirth in the Copan Valley, Honduras.” Paper presented at the 88th Annual Meeting of the Society for American Archaeology, Portland, Oregon, 2023.
 
-Bassie-Sweet, Karen. “Corn Deities and the Complementary Male/Female Principle.” Mesoweb, September 2000. <https://www.mesoweb.com/features/bassie/corn/Corn_Deities.pdf>.
+Bassie-Sweet, Karen. “Corn Deities and the Complementary Male/Female Principle.” Mesoweb, September 2000. [https://www.mesoweb.com/features/bassie/corn/Corn_Deities.pdf](https://www.mesoweb.com/features/bassie/corn/Corn_Deities.pdf).
 
 Bassie-Sweet, Karen. *Maya Sacred Geography and the Creator Deities*. University of Oklahoma Press, 2008.
 
 Bastos, Santiago, and Aura Cumes, eds. *Mayanización y vida cotidiana: La ideología multicultural en la sociedad guatemalteca*, vols. 1–4. FLACSO, Centro de Investigaciones Regionales de Mesoamérica, CHOLSAMAJ, 2007.
 
-Bautista Vázquez, Ruperta. “Cuatro poemas.” *Latin American Literature Today*, no. 8 (October 2018). Translated by Paul M. Worley. <https://latinamericanliteraturetoday.org/es/2018/10/four-poems-ruperta-bautista-vazquez/>.
+Bautista Vázquez, Ruperta. “Cuatro poemas.” *Latin American Literature Today*, no. 8 (October 2018). Translated by Paul M. Worley. [https://latinamericanliteraturetoday.org/es/2018/10/four-poems-ruperta-bautista-vazquez/](https://latinamericanliteraturetoday.org/es/2018/10/four-poems-ruperta-bautista-vazquez/).
 
 Benavides Castillo, Antonio. *Edzná: Una ciudad prehispánica de Campeche/A Pre-Columbian City in Campeche*. Translated by Christopher J. Follet. Instituto Nacional de Antropología e Historia and University of Pittsburgh, 1997.
 
@@ -42,9 +42,9 @@ Bennett, Joyce. “Traje’s Future: Gendered Paths in Guatemala.” *Native Ame
 
 Brady, James E., and Wendy Ashmore. “Mountains, Caves, Water: Ideational Landscapes of the Ancient Maya.” In *Archaeologies of Landscape: Contemporary Perspectives*. Edited by Wendy Ashmore and A. Bernard Knapp. Blackwell, 1999.
 
-Brittenham, Claudia. “Architecture, Vision, and Ritual: Seeing Maya Lintels at Yaxchilan Structure 23.” *Art Bulletin* 101, no. 3 (2019): 8–36, <https://doi.org/10.1080/00043079.2019.1564175>.
+Brittenham, Claudia. “Architecture, Vision, and Ritual: Seeing Maya Lintels at Yaxchilan Structure 23.” *Art Bulletin* 101, no. 3 (2019): 8–36, [https://doi.org/10.1080/00043079.2019.1564175](https://doi.org/10.1080/00043079.2019.1564175).
 
-Calderón, Barbara. “Demons and Deities: Martine Gutierrez’s Indigenous Inspired Iconography,” Art 21, August 1, 2019. <https://art21.org/read/demons-deities-martine-gutierrez/>.
+Calderón, Barbara. “Demons and Deities: Martine Gutierrez’s Indigenous Inspired Iconography,” Art 21, August 1, 2019. [https://art21.org/read/demons-deities-martine-gutierrez/](https://art21.org/read/demons-deities-martine-gutierrez/).
 
 Camus, Manuela. “Mujeres y mayas: Sus distintas expresiones.” *INDIANA* 17/18 (2000/2001): 31–56.
 
@@ -66,9 +66,9 @@ Chinchilla Mazariegos, Oswaldo, et al., eds. *Lives of the Gods: Divinity in May
 
 Chinchilla Mazariegos, Oswaldo. *Art and Myth of the Ancient Maya*. Yale University Press, 2017.
 
-Chirix García, Emma. “Kaqchikel Women and Their Bodies.” Translated by Gloria E. Chacón and Juan G. Sánchez. Siwar Mayu, 2009. <https://siwarmayu.com/Kaqchikel-women-and-their-bodies-emma-delfina-chirix/>.
+Chirix García, Emma. “Kaqchikel Women and Their Bodies.” Translated by Gloria E. Chacón and Juan G. Sánchez. Siwar Mayu, 2009. [https://siwarmayu.com/Kaqchikel-women-and-their-bodies-emma-delfina-chirix/](https://siwarmayu.com/Kaqchikel-women-and-their-bodies-emma-delfina-chirix/).
 
-Chirix, Emma. “Body: Colonialism and Civilizing Project.” Interview by Karina Sic, February 18, 2020. <https://www.youtube.com/watch?v=2coNiMVtlks>.
+Chirix, Emma. “Body: Colonialism and Civilizing Project.” Interview by Karina Sic, February 18, 2020. [https://www.youtube.com/watch?v=2coNiMVtlks](https://www.youtube.com/watch?v=2coNiMVtlks).
 
 Clancy, Flora S., et al. *Maya: Treasures of an Ancient Civilization*. Harry N. Abrams, 1985.
 
@@ -88,7 +88,7 @@ Cornejo, Kency. *Visual Disobedience: Art and Decoloniality in Central America*.
 
 Cosminsky, Sheila. “Maya Midwives of Southern Mexico and Guatemala.” In *Mesoamerican Healers*. Edited by Brad R. Huber and Alan R. Sandstrom. University of Texas Press, 2001.
 
-Coy, Negma. “Three Poems.” Translated by Paul Worley. *Latin American Literature Today*, no. 11 (August 2019). <https://latinamericanliteraturetoday.org/2019/08/three-poems-negma-coy/>.
+Coy, Negma. “Three Poems.” Translated by Paul Worley. *Latin American Literature Today*, no. 11 (August 2019). [https://latinamericanliteraturetoday.org/2019/08/three-poems-negma-coy/](https://latinamericanliteraturetoday.org/2019/08/three-poems-negma-coy/).
 
 Cú, Maya. “Poetas y escritoras mayas de Guatemala: Del silencio a la palabra.” *Diálogo* 19, no. 1 (2016): 81–88.
 
@@ -120,13 +120,13 @@ Fields, Virginia M., and Dorie Reents-Budet, eds. *Lords of Creation: The Origin
 
 Finamore, Daniel, and Stephen D. Houston, eds. *Fiery Pool: The Maya and the Mythic Sea*. Peabody Essex Museum in association with Yale University Press, 2010.
 
-Food and Agriculture Organization of the United Nations. “Globally Important Agricultural Heritage Systems: China, Mexico, Morocco and Spain Get Additional Sites, Along with First One in Thailand.” November 4, 2022. <https://www.fao.org/newsroom/detail/globally-important-agricultural-heritage-systems-china-mexico-morocco-and-spain-get-additional-sites-along-with-first-one-in-thailand/en>.
+Food and Agriculture Organization of the United Nations. “Globally Important Agricultural Heritage Systems: China, Mexico, Morocco and Spain Get Additional Sites, Along with First One in Thailand.” November 4, 2022. [https://www.fao.org/newsroom/detail/globally-important-agricultural-heritage-systems-china-mexico-morocco-and-spain-get-additional-sites-along-with-first-one-in-thailand/en](https://www.fao.org/newsroom/detail/globally-important-agricultural-heritage-systems-china-mexico-morocco-and-spain-get-additional-sites-along-with-first-one-in-thailand/en).
 
-Food and Agriculture Organization of the United Nations. Proposal for the Recognition of Ich Kool: Mayan Milpa of the Yucatan Peninsula, Mexico, as a Globally Important Agricultural Heritage System. United Nations, 2023. <https://openknowledge.fao.org/server/api/core/bitstreams/2f643306-df68-4185-a68b-6aacb5c0c128/content>.
+Food and Agriculture Organization of the United Nations. Proposal for the Recognition of Ich Kool: Mayan Milpa of the Yucatan Peninsula, Mexico, as a Globally Important Agricultural Heritage System. United Nations, 2023. [https://openknowledge.fao.org/server/api/core/bitstreams/2f643306-df68-4185-a68b-6aacb5c0c128/content](https://openknowledge.fao.org/server/api/core/bitstreams/2f643306-df68-4185-a68b-6aacb5c0c128/content).
 
 Ford, Anabel, and Ronald Nigh. *The Maya Forest Garden: Eight Millennia of Sustainable Cultivation of the Tropical Woodlands*. Routledge, 2016.
 
-Fornoff, Carolyn. “Everything Is in Motion: A Conversation with Beatriz Cortez.” *Monument Lab*, April 5, 2021, <https://monumentlab.com/bulletin/everything-is-in-motion-a-conversation-with-beatriz-cortez>.
+Fornoff, Carolyn. “Everything Is in Motion: A Conversation with Beatriz Cortez.” *Monument Lab*, April 5, 2021, [https://monumentlab.com/bulletin/everything-is-in-motion-a-conversation-with-beatriz-cortez](https://monumentlab.com/bulletin/everything-is-in-motion-a-conversation-with-beatriz-cortez).
 
 Frühsorge, Lars. “Archaeological Heritage in Guatemala: Indigenous Perspectives on the Ruins of Iximche′.” *Archaeologies* 3, no. 1 (2007): 39–58.
 
@@ -138,9 +138,9 @@ Gentle, Paul F. “Cocoa as an Early Form of Money in the Economic Sense: Satisf
 
 Gillespie, Susan D. “Embodied Persons and Heroic Kings in Late Classic Maya Imagery.” In *Past Bodies: Body-Centred Research in Archaeology*. Edited by Dušan Borić and John Robb. Oxbow Books, 2008.
 
-Goldman Environmental Prize. “2020 Goldman Environmental Prize: Leydy Pech.” Accessed October 31, 2025. <https://www.goldmanprize.org/recipient/leydy-pech/#recipient-bio>.
+Goldman Environmental Prize. “2020 Goldman Environmental Prize: Leydy Pech.” Accessed October 31, 2025. [https://www.goldmanprize.org/recipient/leydy-pech/#recipient-bio](https://www.goldmanprize.org/recipient/leydy-pech/#recipient-bio).
 
-Gómez, Cecilia. Artist statement for *Jal jkuxlejaltik (Life Is Long)*. Espacio Artístico MUY. Accessed October 28, 2025. <https://www.galeriamuy.org/en/artists/cecilia-gomez/>.
+Gómez, Cecilia. Artist statement for *Jal jkuxlejaltik (Life Is Long)*. Espacio Artístico MUY. Accessed October 28, 2025. [https://www.galeriamuy.org/en/artists/cecilia-gomez/](https://www.galeriamuy.org/en/artists/cecilia-gomez/).
 
 Gotkowitz, Laura, ed. *Histories of Race and Racism: The Andes and Mesoamerica from Colonial Times to Present*. Duke University Press, 2011.
 
@@ -174,11 +174,11 @@ Little, Walter E. “Façade to Street to Façade: Negotiating Public Spatial Le
 
 Lookabaugh, Lara. “Mujeres tejedoras del conocimiento: Mam Maya Women Curating Past and Present to Weave the Future in Guatemala.” *Gender, Place and Culture* 30, no. 1 (2023): 28–49.
 
-Lopes, Luís. “On the Text and Iconography of a Vessel in the Popol Vuh Museum.” Mesoweb, 2005. <https://www.dcc.fc.up.pt/~lblopes/epigraphy/papers/popolvuh05.pdf>.
+Lopes, Luís. “On the Text and Iconography of a Vessel in the Popol Vuh Museum.” Mesoweb, 2005. [https://www.dcc.fc.up.pt/~lblopes/epigraphy/papers/popolvuh05.pdf](https://www.dcc.fc.up.pt/~lblopes/epigraphy/papers/popolvuh05.pdf).
 
 López, Miguel A., ed. *And If I Devoted My Life to One of Its Feathers? Aesthetic Responses to Extraction, Accumulation, and Dispossession*. Kunsthalle Wien, Wiener Festwochen, Sternberg Press, 2022.
 
-López, Miguel. “Paula Nicho.” La Biennale di Venezia. Accessed March 11, 2024. <https://www.labiennale.org/en/art/2024/nucleo-contemporaneo/paula-nicho>.
+López, Miguel. “Paula Nicho.” La Biennale di Venezia. Accessed March 11, 2024. [https://www.labiennale.org/en/art/2024/nucleo-contemporaneo/paula-nicho](https://www.labiennale.org/en/art/2024/nucleo-contemporaneo/paula-nicho).
 
 Low, Setha M. “Indigenous Architecture and the Spanish American Plaza in Mesoamerica and the Caribbean.” *American Anthropologist* 97, no. 4 (1995): 748–62.
 
@@ -212,7 +212,7 @@ Navarro-Farr, Olivia C., et al. “Burial 61 at El Perú-Waka′’s Structure M
 
 Navarro-Farr, Olivia C., et al. “Snake Queens and Political Consolidation: How Royal Women Helped Create Kaan: A View from Waka′.” *Ancient Mesoamerica* 35, no. 3 (2024): 766–83.
 
-O’Connor, Amber. “Maya Foodways: A Reflection of Gender and Ideology.” In *Pre-Columbian Foodways: Interdisciplinary Approaches to Food, Culture, and Markets in Ancient Mesoamerica*. Edited by John E. Staller and Michael Carrasco. Springer, 2010. <http://catdir.loc.gov/catdir/enhancements/fy1010/2010292464-t.html>.
+O’Connor, Amber. “Maya Foodways: A Reflection of Gender and Ideology.” In *Pre-Columbian Foodways: Interdisciplinary Approaches to Food, Culture, and Markets in Ancient Mesoamerica*. Edited by John E. Staller and Michael Carrasco. Springer, 2010. [http://catdir.loc.gov/catdir/enhancements/fy1010/2010292464-t.html](http://catdir.loc.gov/catdir/enhancements/fy1010/2010292464-t.html).
 
 Ossa, Alanna, et al. “The Size of Plazas in Mesoamerican Cities and Towns: A Quantitative Analysis.” *Latin American Antiquity* 28, no. 4 (2017): 457–75.
 
@@ -220,7 +220,7 @@ Otzoy, Irma. “Identidad y trajes mayas.” *Mesoamérica* 23 (June 1992): 95�
 
 Ou, Cecily. “Regina José Galindo: Ríos de Gente, Produced by Maiz de Vida, for the Festival Libertad Para El Agua, Various Locations Including Monte Olivo, Comunidad Nuevo Montecristo, Lanquín and San Juan Chamelco, Guatemala, April 15, 2021.” *Senses and Society* 17, no. 1 (2022): 149–52.
 
-Ozer, Samantha. “Guatemala’s Paiz Art Biennial Considers Language’s Power and Limitations in Addressing Violence.” *Art Newspaper*, July 25, 2023, <https://www.theartnewspaper.com/2023/07/25/paiz-art-biennial-guatemala-language-violence-ecology>.
+Ozer, Samantha. “Guatemala’s Paiz Art Biennial Considers Language’s Power and Limitations in Addressing Violence.” *Art Newspaper*, July 25, 2023, [https://www.theartnewspaper.com/2023/07/25/paiz-art-biennial-guatemala-language-violence-ecology](https://www.theartnewspaper.com/2023/07/25/paiz-art-biennial-guatemala-language-violence-ecology).
 
 Palmer, Hannah. “U Nojil a Ch'i'ibal: Briceida Cuevas Cob’s Poetic Empowerment of Yucatec Maya Women.” *Studies in American Indian Literatures* 32, nos. 1–2 (2020): 26–51.
 
@@ -230,7 +230,7 @@ Past, Ámbar, ed. and English trans. *Incantations by Mayan Women*. Taller Leña
 
 Prechtel, Martin, and Robert S. Carlsen. “Weaving and Cosmos Amongst the Tzutujil Maya of Guatemala.” *RES: Anthropology and Aesthetics* 15 (Spring 1988): 122–32.
 
-Quintanilla Sangüeza, Victor. “Leydy Pech, the Guardian of the Bees.” *Interamerican Association for Environmental Defense (AIDA)*, April 19, 2019, <https://aida-americas.org/en/blog/leydy-pech-guardian-bees>.
+Quintanilla Sangüeza, Victor. “Leydy Pech, the Guardian of the Bees.” *Interamerican Association for Environmental Defense (AIDA)*, April 19, 2019, [https://aida-americas.org/en/blog/leydy-pech-guardian-bees](https://aida-americas.org/en/blog/leydy-pech-guardian-bees).
 
 Rich, Michelle Evelyn. “Ritual, Royalty and Classic Period Politics: The Archaeology of the Mirador Group at El Peru-Waka′, Peten, Guatemala.” PhD diss., Southern Methodist University, 2011.
 
@@ -238,11 +238,11 @@ Román Ramírez, Edwin, et al. “A Teotihuacan Altar at Tikal, Guatemala: Centr
 
 Rousseau, Stephanie, and Anahi Morales Hudon. *Indigenous Women’s Movements in Latin America: Gender and Ethnicity in Peru, Mexico, and Bolivia*. Palgrave Macmillan, 2016.
 
-Saberes podcast. “Del mayámetro al ladinómetro: Con Maria Jacinta Xon.” Interview by Sara Curruchich. September 5, 2023. <https://www.youtube.com/watch?v=LZ58Hi4xl0o>.
+Saberes podcast. “Del mayámetro al ladinómetro: Con Maria Jacinta Xon.” Interview by Sara Curruchich. September 5, 2023. [https://www.youtube.com/watch?v=LZ58Hi4xl0o](https://www.youtube.com/watch?v=LZ58Hi4xl0o).
 
 Sachse, Frauke. “Metaphors of Maize: Otherworld Conceptualizations and the Cultural Logic of Human Existence in the Popol Vuh.” In *The Myths of the Popol Vuh in Cosmology, Art, and Ritual*. Edited by Holley Moyes et al. University of Colorado Press, 2021.
 
-Sánchez Gamboa, Ángel A., and Guido Krempel. “Monuments of Yaxchilan: Lintel 17.” Mesoweb. Accessed December 10, 2025. <https://www.mesoweb.com/monuments/Yaxchilan/media/Lintel_17.pdf>.
+Sánchez Gamboa, Ángel A., and Guido Krempel. “Monuments of Yaxchilan: Lintel 17.” Mesoweb. Accessed December 10, 2025. [https://www.mesoweb.com/monuments/Yaxchilan/media/Lintel_17.pdf](https://www.mesoweb.com/monuments/Yaxchilan/media/Lintel_17.pdf).
 
 Sántiz Gómez, Maruch. *Creencias de nuestros antepassados: Fotografías*. Centro de la imagen, Ciesas, and Casa de las Imágenes, 1998.
 

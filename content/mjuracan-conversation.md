@@ -9,7 +9,7 @@ contributor:
 
 In Our Own Words: A Conversation Between Victoria Lyall and Maya Juracán Below, Victoria Lyall, co-curator of *To Take Back Our Breath: Maya Women Across Time*, interviews independent curator and scholar, Maya Juracán (fig. 1)*.* Based in Guatemala City, Juracán, a curator, educator, writer, and researcher, focuses on contemporary Central American art through a community-based and activist lens. In 2018, she co-curated the 21st Bienal de Arte Paiz with Gerardo Mosquera and Laura Wellen. Her practice explores questions of feminism, resistance, and art theory and includes initiatives such as Proyecto 44, Bienal en Resistencia, and La Revuelta. Most recently she joined Espacio Artístico MUY based in San Cristobal Chiapas as artistic director. She is currently a professor of contemporary art history at the Universidad Francisco Marroquín in Guatemala. The following conversation was conducted in both English and Spanish and has been translated fully into English. Its content has been edited for clarity and legibility.
 
-**Beginnings and the Emergence of Proyecto** **’44**
+**Beginnings and the Emergence of Proyecto ’44**
 
 **Victoria Lyall:** Martha Few’s presentation gives us a little bit of insight into some of the barriers that were erected during the colonial period to the visibilization of Indigenous identity and how often Indigenous people employed strategies to either obfuscate or deploy their very being in front of these bureaucratic, colonial nation-states (see Few in this volume). Martha’s presentation also gave us a glimpse into the strategies used by Indigenous communities to preserve and protect their identities and ethnicities as well as the strategies employed to confront governments and bureaucracies.
 

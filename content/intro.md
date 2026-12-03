@@ -32,4 +32,4 @@ Victoria Isabel Lyall
 
 [^1]: Spanish: Rosario Castellanos, *Balún-Canán* (Fondo de Cultura Económica, 2000), 9. English: Rosario Castellanos, *The Nine Guardians*, trans. Irene Nicholson (Faber and Faber, 1959), 13.
 
-[^2]: Asociación Femenina para el Desarrollo de Sacatepéquez and Aura Cumes, *Nuestros Tejidos Son Los Libros Que La Colonía No Pudo Quemar: El Camino Del Movimiento Nacional de Tejedoras Mayas de Guatemala* (Santiago Sacatepéquez, Guatemala: Asociación Femenina para el Desarrollo de Sacatepéquez, 2020), <https://www.mayanhands.org/products/nuestros-tejidos-son-los-libros-que-la-colonia-no-pudo-quemar>.
+[^2]: Asociación Femenina para el Desarrollo de Sacatepéquez and Aura Cumes, *Nuestros Tejidos Son Los Libros Que La Colonía No Pudo Quemar: El Camino Del Movimiento Nacional de Tejedoras Mayas de Guatemala* (Santiago Sacatepéquez, Guatemala: Asociación Femenina para el Desarrollo de Sacatepéquez, 2020), [https://www.mayanhands.org/products/nuestros-tejidos-son-los-libros-que-la-colonia-no-pudo-quemar](https://www.mayanhands.org/products/nuestros-tejidos-son-los-libros-que-la-colonia-no-pudo-quemar).
