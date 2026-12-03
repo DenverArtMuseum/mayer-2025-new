@@ -1,7 +1,7 @@
 ---
 title: María García, a Maya Healer and Midwife in Colonial Guatemala
 layout: essay
-order: 500
+order: 700
 contributor:
     - id: mfew
 ---
