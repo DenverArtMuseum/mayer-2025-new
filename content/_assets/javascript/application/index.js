@@ -14,6 +14,7 @@ import '../../styles/screen.scss'
 //import '../../styles/custom.css'
 
 // Modules (feel free to define your own and import here)
+import liitlefoot from 'littlefoot'
 import './soundcloud-api.min.js'
 import { goToFigureState, setUpUIEventHandlers } from './canvas-panel.js'
 import Accordion from './accordion.js'
@@ -311,3 +312,27 @@ window.addEventListener('load', () => {
     })
   }
 })
+
+littlefoot({
+  activateOnHover: true,
+  buttonTemplate: '<button aria-label="Footnote <% number %>" class="littlefoot__button" id="<% reference %>" title="See Footnote <% number %>" /> <% number %> </button>'
+});
+
+// Prepends "#lf-"" to  footnote's link to anchor, to match Littlefoot's button
+$('a.footnote-backref').each(function() {
+  var href = $(this).attr('href');
+  if( !/^\#lf-/.test(href) ) {
+      var newhref = href.replace(/#/, "#lf-");
+      $(this).attr('href',newhref);
+
+      //location.href = href;
+  }
+});
+// Makes sure anchor links do not open new tab
+// TODO: this could be better for sure
+$("body").on("click", "a.footnote-backref[data-href]", function() {
+  var href = $(this).data("href");
+  if (href) {
+      location.href = href;
+  }
+});
