@@ -35,7 +35,7 @@ export default function (eleventyConfig) {
     const isHomePage = currentPage.url === home
 
     const navBarLabel = ({ label, short_title, title }) => {
-      return pageTitle({ label, title: short_title || truncate(title, 34) })
+      return pageTitle({ label, title: short_title || title })
     }
 
     const navBarSearchButton = () => {
@@ -88,13 +88,14 @@ export default function (eleventyConfig) {
                 <use xlink:href="#left-arrow-icon"></use>
               </switch>
             </svg>
-            ${navBarLabel({ label, short_title, title })}
+            <span class="hide-small-screen">${navBarLabel({ label, short_title, title })}</span>
           </a>
         </li>
       `
     }
 
     const navBarHomeButton = () => {
+      return ''; // Never use the Home Button
       if (!previousPage) return ''
       return html`
         <li class="quire-navbar-page-controls__item quire-home-page">
@@ -120,7 +121,7 @@ export default function (eleventyConfig) {
         <li class="quire-navbar-page-controls__item quire-next-page">
           <a href="${url}" rel='next'>
             <span class="visually-hidden">Next Page: </span>
-            ${navBarLabel({ label, short_title, title })}
+            <span class="hide-small-screen">${navBarLabel({ label, short_title, title })}</span>
             <svg data-outputs-exclude="epub,pdf">
               <switch>
                 <use xlink:href="#right-arrow-icon"></use>
@@ -138,7 +139,9 @@ export default function (eleventyConfig) {
         </a>
         <nav class="quire-navbar-controls">
           <div class="quire-navbar-controls__left">
-            ${navBarSearchButton()}
+            <div class="logo">
+              <a class="logo-link" href="/" title="Home" rel="home"><img src="/_assets/images/nav-logo.svg" alt=""></a>
+            </div>
           </div>
           <div class="quire-navbar-controls__center">
             <ul class="quire-navbar-page-controls" role="navigation" aria-label="quick">
@@ -162,7 +165,18 @@ export default function (eleventyConfig) {
                   <use xlink:href="#nav-icon"></use>
                 </switch>
               </svg>
-              <span class="visually-hidden">Table of Contents</span>
+              <span class="hide-small-screen text-label">Contents</span>
+            </button>
+            <button
+              class="quire-navbar-button search-button"
+              aria-controls="quire-search"
+              onclick="toggleSearch()">
+              <svg data-outputs-exclude="epub,pdf">
+                <switch>
+                  <use xlink:href="#search-icon"></use>
+                </switch>
+              </svg>
+              <span class="hide-small-screen text-label">Search</span>
             </button>
           </div>
         </nav>
