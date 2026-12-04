@@ -41,8 +41,9 @@ div {
       font-size: 0.875rem;
 
       a {
-        color: $accent-color;
-        border-bottom: 1px dotted;
+        color: $content-link-color;
+        text-decoration: underline;
+        text-decoration-style: dotted;
       }
     }
 
@@ -52,8 +53,9 @@ div {
     }
 
     a {
-      color: $accent-color;
-      border-bottom: 1px dotted;
+      color: $content-link-color;
+      text-decoration: underline;
+      text-decoration-style: dotted;
     }
   }
 

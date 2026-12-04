@@ -44,9 +44,6 @@
       // color: $frcolor;
     }
   }
-  a {
-    border-bottom-color: $frcolor !important;
-  }
 }
 
 // Adjust text color based background
@@ -80,7 +77,7 @@
       @return $white;
     }
   } @else {
-    @return $accent-color;
+    @return $content-link-color;
   }
 }
 
