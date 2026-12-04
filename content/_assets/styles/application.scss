@@ -2,6 +2,7 @@
 // Application.scss
 // -----------------------------------------------------------------------------
 @import "bulma/sass/utilities/initial-variables.sass";
+@import "initial-utilities";
 @import "colors";
 @import "variables";
 
@@ -10,7 +11,7 @@
 // This Quire theme is built on the Bulma CSS framework (https://bulma.io/), the
 // following variables are standard in Bulma, but are also used in, and
 // in some cases modified for, Quire as well.
-$gap: 16px;
+$gap: 1rem;
 $tablet: 600px; 
 $desktop: 1024px; 
 $widescreen: 1184px;

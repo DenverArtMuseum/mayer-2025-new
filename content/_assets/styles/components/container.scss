@@ -22,7 +22,6 @@ $fullhd: 1376 !default; // This should probably be larger as well
   }
   @include from($desktop) {
     margin: 0 auto;
-    // TODO: Why is font-size ever set directly on .container and not its contents?
     max-width: $quire-page-content-width; 
     &.is-fluid {
       margin-left: 4 * $gap;

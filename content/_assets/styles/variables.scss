@@ -38,8 +38,15 @@ $typeface-montserrat: 'Montserrat Variable', sans-serif;
 
 // Page typography
 // -----------------------------------------------------------------------------
-$quire-base-font-size: 1.25rem;
+$quire-base-font-size: 1.25rem; // 20px at 100% zoom defined in rem for better a11y
+$quire-base-line-height: 2; // Why wasn't this a variable in the first place?
+$quire-caption-line-height: 1.7;
+$quire-backmatter-line-height: 1.6;
 $quire-page-paragraph-style: line-space; // or use indent
+
+$quire-base-type-padding-vert: 2.5rem;
+$quire-base-type-padding-horiz: 2.5rem;
+$quire-page-content-width: 53rem + (2 * $quire-base-type-padding-horiz);
 
 // Cover typography
 // -----------------------------------------------------------------------------
