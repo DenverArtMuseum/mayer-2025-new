@@ -48,7 +48,7 @@ body {
 .quire-page {
 
   @media screen {
-    min-height: calc(100vh - #{$navbar-height} - #{$quire-progress-bar-height});
+    min-height: calc(100vh - #{$navbar-height});
   }
   @media print {
     min-height: calc($print-height - $print-top-margin - $print-bottom-margin);
@@ -469,19 +469,14 @@ body {
 
     .container {
       background-color: $content-background-color;
-      padding: 2em 2.75em 0em;
+      padding: 2em 2.5em 0em;
       margin: 0 auto;
-      max-width: px-to-rem($desktop) + (1.25 * $gap);
-      width: px-to-rem($desktop) + (1.25 * $gap);
+
       @media print {
         background-color: transparent;
         max-width: initial;
         width: initial;
         padding: 0;
-      }
-      @media screen and (max-width: $desktop) {
-        width: 100%;
-        max-width: 100%;
       }
 
       &:after {
@@ -718,9 +713,9 @@ body {
       }
     }
     &--full-height {
-      height: calc(100vh - #{$navbar-height} - #{$quire-progress-bar-height});
+      height: calc(100vh - #{$navbar-height});
       &.hero-image {
-        height: calc(100vh - #{$navbar-height} - #{$quire-progress-bar-height});
+        height: calc(100vh - #{$navbar-height});
         max-height: initial;
         .hero-body {
           @media print {
