@@ -16,7 +16,7 @@
 // html
 // -----------------------------------------------------------------------------
 html {
-  font-size: $quire-base-font-size;
+  font-size: 100%;
   @media print {
     font-size: $print-base-font-size;
   }
@@ -37,6 +37,10 @@ html {
                                   supported by Chrome and Opera */
   }
   overflow-y: visible;
+}
+
+body {
+  font-size: px-to-rem($quire-base-font-size);
 }
 
 // .quire-page
