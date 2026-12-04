@@ -40,7 +40,7 @@ export default class FigureMedia {
   #sequences
 
   constructor (iiifConfig, imageProcessor, data) {
-    const { baseURI, debugLog, dirs, manifestFileName } = iiifConfig
+    const { baseURI, debugLog, dirs, manifestFileName, baseTileQuality } = iiifConfig
     const outputDir = path.join(dirs.outputPath, data.id)
     const outputPathname = path.posix.join(dirs.outputPath, data.id)
 
@@ -112,6 +112,7 @@ export default class FigureMedia {
       media_id: mediaId,
       media_type: mediaType,
       src,
+      tileQuality: tileQuality,
       zoom
     } = data
 
@@ -149,6 +150,7 @@ export default class FigureMedia {
     this.outputFormat = format && format.output
     this.processImage = imageProcessor
     this.src = src
+    this.tileQuality = tileQuality || baseTileQuality
 
     /**
      * We are disabling zoom for all sequence figures
@@ -455,7 +457,8 @@ export default class FigureMedia {
       if (this.debugLog) logger.debug(`processing annotation image ${item.src}`)
       if (item.isImageService) this.validateImageForTiling(item.src)
       return item.src && this.processImage(item.src, this.outputDir, {
-        tile: item.isImageService
+        tile: item.isImageService,
+        tileQuality: this.tileQuality
       })
     }))
 
@@ -574,6 +577,7 @@ export default class FigureMedia {
 
       options.iiifEndpoint = Boolean(this.iiifImage)
       options.tile = true
+      options.tileQuality = this.tileQuality
     }
 
     const { errors, metadata } = await this.processImage(this.src ?? this.iiifImage, this.outputDir, options)
@@ -611,6 +615,7 @@ export default class FigureMedia {
       if (this.debugLog) logger.debug(`processing sequence image ${item.src}`)
       return item.src && this.processImage(item.src, this.outputDir, {
         tile: item.isImageService,
+        tileQuality: this.tileQuality,
         transformations: isStartItem ? transformations : []
       })
     }))

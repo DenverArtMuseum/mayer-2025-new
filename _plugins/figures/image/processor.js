@@ -16,7 +16,7 @@ const logger = chalkFactory('Figures:ImageProcessor', 'DEBUG')
  */
 export default class ImageProcessor {
   constructor (iiifConfig) {
-    const { debugLog, imagesDir, inputRoot, outputRoot } = iiifConfig.dirs
+    const { debugLog, imagesDir, inputRoot, outputRoot, tileQuality } = iiifConfig.dirs
     const tiler = new Tiler(iiifConfig)
     const transformer = new Transformer(iiifConfig)
 
@@ -24,6 +24,7 @@ export default class ImageProcessor {
     this.debugLog = debugLog
     this.outputRoot = outputRoot
     this.tiler = tiler.tile.bind(tiler)
+    this.tileQuality = tileQuality
     this.transform = transformer.transform.bind(transformer)
 
     if (this.debugLog) {

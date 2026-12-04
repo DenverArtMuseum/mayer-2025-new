@@ -94,6 +94,11 @@ export default (eleventyConfig) => {
      */
     tileSize: 256,
     /**
+     * Default JPEG quality for tiles
+     * @type {Number} 
+     */
+    tileQuality: 80,
+    /**
      * Each figure image is generates an output file from the configured transformations.
      *
      * @type {Array<Object>}
