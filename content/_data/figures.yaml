@@ -1,17 +1,17 @@
 figure_list:
-  - id: few-fig-1
+  - id: mfew-fig-1
     src: figures/inline/mfew-fig-1.jpg
     label: "Fig. 1"
     caption: "Inquisition document mentioning María García, 1705. Inquisición, Volumen 729, Expediente 4, Foja 342. Archivo General de la Nación, Mexico City."
     alt: "A page from an old book with yellowed paper and text scrawled in black ink. Words from the reverse bleed through, making it difficult to read."
 
-  - id: few-fig-2
+  - id: mfew-fig-2
     src: figures/inline/mfew-fig-2.jpg
     label: "Fig. 2"
     caption: "Francisco Hernández, Rerum medicarum Novae Hispane thesauraus, seu, Plantarum animaliummineralium, Mexicanorum historia, 193. Rome: Ex typographeio Vitais Mascardi, 1651."
     alt: "A page from an old book with drawn diagrams of leafy plants on the left and printed text in Spanish on the right."
 
-  - id: few-fig-3
+  - id: mfew-fig-3
     src: figures/inline/mfew-fig-3.jpg
     label: "Fig. 3"
     caption: "Bernardino de Sahagún, Florentine Codex, Book 11, page 144. Getty Digital Florentine Codex."
