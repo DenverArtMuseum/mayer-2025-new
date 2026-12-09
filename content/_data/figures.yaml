@@ -218,6 +218,60 @@ figure_list:
   - id: rpalacios-fig-7
     src: figures/inline/rpalacios-fig-7.jpg
     label: "Fig. 7"
-    caption: "Comunidad colectivo Tz’unun Ya’, 2023. "
+    caption: "Comunidad colectivo Tz’unun Ya’, 2023."
     alt: "Many women walk in a single line, carrying woven baskets filled with plastic trash on their heads."
-     
+         
+  - id: mmartinez-fig-1
+    src: figures/inline/mmartinez-fig-1.png
+    label: "Fig. 1"
+    caption: "Collaborators by language group. Bar graph showing the distribution of the thirty-five participants: Tsotsil (20), Tseltal (10), Ch'ol (5), 2025–2026. Created by the author."
+    alt: "A bar graph under the question in Spanish, “Do you consider yourself to be someone of a Maya linguistic group? If so, which group?” with four categories where the second bar labeled Tsotsil is the highest."
+             
+  - id: mmartinez-fig-2
+    src: figures/inline/mmartinez-fig-2.jpg
+    label: "Fig. 2"
+    caption: "Gran OM & Kloer, Mujer luchando (A woman fighting), 2018. In: A. Gil 2023, ¿A quiénes les habla el zapatismo ahora? EZLN Dossier. Revista de la Universidad de México, no. 903/904, New Epoch: 18."
+    alt: "A colored poster in linocut relief printmaking style featuring a dark haired woman with a bandana covering her face. The text reads in Spanish “A woman fighting, the future of all is changing."
+      
+  - id: mmartinez-fig-3
+    src: figures/inline/mmartinez-fig-3.jpg
+    label: "Fig. 3"
+    caption: "Clere López, *Vaichil ta k'ok'* (Mi sueño en llamas, My burning dream), Chamula, Chiapas, Mexico, 2025. Acrylic on canvas, Courtesy of the artist. Photography credit © Säsäknichim_martinez."
+    alt: "A painting of a woman wearing a pink headscarf and holding books. The books are on fire and labeled “Art, Mathematics, History, Science, How to Succeed in Life."
+           
+  - id: mmartinez-fig-4
+    src: figures/inline/mmartinez-fig-4.png
+    label: "Fig. 4"
+    caption: "Level of education of the collaborators. Bar graph showing: bachelor's degree (20), master's degree (10), doctorate (5), 2025–2026. Created by the author."
+    alt: "A bar graph labeled in Spanish “Level of Studies of the Collaborators.” The category “University” is the highest."    
+               
+  - id: mmartinez-fig-5
+    src: figures/inline/mmartinez-fig-5.png
+    label: "Fig. 5"
+    caption: "Radius of action of contemporary Maya women. Sector diagram showing the distribution of the 35 participants in four areas: Art (15), academia (10), activism (6), politics (4), 2025–2026. Created by the author."
+    alt: "The diagram depicts four interlocking ovals with text. The central oval reads, “Successors of practices and knowledge in their communities” while the three smaller ovals overlapping read, “Academics,” “Artists,” and “Activists."    
+  
+  - id: mmartinez-fig-6
+    src: figures/inline/mmartinez-fig-6.png
+    label: "Fig. 6" 
+    caption: "Occupation of Maya women collaborators. Bar graph showing the occupations: textile art (10), photography (7), painting (7), academia (6), activism (5), 2025–2026. Created by the author."
+    alt: "A bar graph that reads “Occupations.” The three highest bars are “Activist,” “Academic,” and “Artist.” The remaining categories are all one or two in count."    
+         
+  - id: mmartinez-fig-7
+    src: figures/inline/mmartinez-fig-7.jpg 
+    label: "Fig. 7" 
+    caption: "Collective Stsebetik Bolom. Tsotsil women from Huixtán, Zinacantán, and Chamula, 2025. Photography credit © Abraham Gómez Vázquez."
+    alt: "A photograph of a group of women and girls in traditional Maya dress standing with the author in front of artwork."    
+       
+  - id: mmartinez-fig-8
+    src: figures/inline/mmartinez-fig-8.png
+    label: "Fig. 8" 
+    caption: "Elements that represent the contemporary Maya woman or that give her identity. Bar chart showing: Language (30 mentions), textiles (28), ideological positioning (25), cultural practices (22), spirituality (18), 2025–2026. Created by the author."
+    alt: "A pie graph of 11 categories with various attributes listed. The four categories that make up majority of the pie are “Language, 31.4%,” “Textile, 20%,” “Cultural practices, 14.3%,” and “Ideological position, 11.4%."    
+             
+  - id: mmartinez-fig-9
+    src: figures/inline/mmartinez-fig-9.jpg 
+    label: "Fig. 9" 
+    caption: "Säsäknichim Martínez, *El poder de la energía femenina* (The Power of Feminine Energy), Huixtán, Chiapas, México, 2022. Textile intervention, Photography credit © Säsäknichim Martínez."
+    alt: "A photograph of a group of women and girls in traditional Maya dress standing with the author in front of artwork."    
+       
