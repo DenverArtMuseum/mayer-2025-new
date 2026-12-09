@@ -70,4 +70,69 @@ figure_list:
     label: "Fig. 9"
     caption: "Fragmented figurine of woman carrying a jar, Cerro Palenque, Honduras, 850–950 CE. Ceramic, Restored height 13–15 cm; preserved width 8 cm. Drawing by Than Saffel."
     alt: "A line drawing of a sculpture in pieces. Visible are a large headpiece, round earrings, an outstretched arm, and fragmented lower body."
+      
+  - id: bcastellanos-fig-1
+    src: figures/inline/bcastellanos-fig-1.jpg
+    label: "Fig. 1"
+    caption: "A mural near the Cenote Dzalbay. Photograph by author."
+    alt: "A painting of a woman wearing an embroidered blouse flipping a tortilla on a comal next to a platter of produce. A raccoon peers over the side of the comal."
   
+  - id: bcastellanos-fig-2
+    src: figures/inline/bcastellanos-fig-2.jpg
+    label: "Fig. 2"
+    caption: "A mural in the plaza of Espita. Photograph by author."
+    alt: "A mural in a plaza on the wall just behind two benches. The mural depicts three women gathering water at a well."
+  
+  - id: bcastellanos-fig-3
+    src: figures/inline/bcastellanos-fig-3.jpg
+    label: "Fig. 3"
+    caption: "A woman walking to the mill. Photograph by author."
+    alt: "A photograph of a woman carrying a small bucket in one hand and a baby in the other."
+  
+  - id: bcastellanos-fig-4
+    src: figures/inline/bcastellanos-fig-4.jpg
+    label: "Fig. 4"
+    caption: "A marriage ceremony. Photograph by author."
+    alt: "A photograph of a man and woman holding up a document. The woman is wearing an embroidered blouse and shawl and the man is wearing all white and a hat."
+  
+  - id: bcastellanos-fig-5
+    src: figures/inline/bcastellanos-fig-5.jpg
+    label: "Fig. 5"
+    caption: "An *internado*. Photograph by author."
+    alt: "Two concrete blocks with a metal gate open to a driveway and property. Stone horse heads sit atop of each block."
+  
+  - id: bcastellanos-fig-6
+    src: figures/inline/bcastellanos-fig-6.jpg
+    label: "Fig. 6"
+    caption: "Preparing for the patron saint festival. Photograph by author."
+    alt: "A black-and-white photograph of two women and a man washing corn in large tin buckets next to a wooden structure."
+  
+  - id: bcastellanos-fig-7
+    src: figures/inline/bcastellanos-fig-7.jpg
+    label: "Fig. 7"
+    caption: "A migrant working as a chambermaid in Cancún. Photograph by author."
+    alt: "A woman in a beige uniform standing at the base of a staircase. She carries two bags in hand."
+  
+  - id: bcastellanos-fig-8
+    src: figures/inline/bcastellanos-fig-8.jpg
+    label: "Fig. 8"
+    caption: "Maya women in Colonia Mario Villanueva. Photograph by author."
+    alt: "Two women standing in front of a house constructed of mismatched wood panels and tarp."
+  
+  - id: bcastellanos-fig-9
+    src: figures/inline/bcastellanos-fig-9.jpg
+    label: "Fig. 9"
+    caption: "Demolished home in Colonia Mario Villanueva. Photograph by author."
+    alt: "A photograph with piles of debris in front of a wooden house."
+
+  - id: bcastellanos-fig-10
+    src: figures/inline/bcastellanos-fig-10.jpg
+    label: "Fig. 10"
+    caption: "Protesting on Avenida Tulum in downtown Cancún. Photograph by author."
+    alt: "A crowd of people with colorful umbrellas and signs marching along a cobblestone street. In front, a woman carries a yellow sign that reads in Spanish, “In Quintana Roo, there are more than 250 thousand citizens without homes."
+
+  - id: bcastellanos-fig-11
+    src: figures/inline/bcastellanos-fig-11.jpg
+    label: "Fig. 11"
+    caption: "Maya elders with the next generation. Photograph by author."
+    alt: "Three women sit on a concrete bench dressed in vibrantly embroidered dresses. The woman in the middle holds a small child on her lap."
