@@ -179,3 +179,45 @@ figure_list:
     caption: "PH Joel, *Artefacto contra el olvido I* (Artifact Against Forgetting I), Guatemala, 2025. Mixed media made from objects of daily and ritual use of the peoples of the Lacandon Forest, 11 3/4 × 13 × 14 3/4 in. (30 × 33 × 37.5 cm). © PH Joel."
     alt: "A sculpture sits on a white pedestal. It is an assemblage of organic materials surrounding an armadillo shell. Hair-like strands hang down from the top of the pedestal."
   
+  - id: rpalacios-fig-1
+    src: figures/inline/rpalacios-fig-1.jpg
+    label: "Fig. 1"
+    caption: "*Día de la mujer 2017 en la Ciudad de Guatemala* (2017 Women's Day in Guatemala City), 2017."
+    alt: "Women with fists in the air carry a vinyl protest banner. It says, in Spanish, “Indigenous women ask the State for protection of our Maya textiles and dress"
+   
+  - id: rpalacios-fig-2
+    src: figures/inline/rpalacios-fig-2.jpg
+    label: "Fig. 2"
+    caption: "Triqui textile, 2026. Courtesy of Paul Worley."
+    alt: "A white textile with black vertical stripes and colorful geometric embroidery."
+  
+  - id: rpalacios-fig-3
+    src: figures/inline/rpalacios-fig-3.jpg
+    label: "Fig. 3"
+    caption: "Weaving from Tsotsil cooperative, 2026. Courtesy of Paul Worley."
+    alt: "A blue textile embroidered with an image of a masked woman with pigtails and the words, “When a woman rises no man is left behind"
+       
+  - id: rpalacios-fig-4
+    src: figures/inline/rpalacios-fig-4.jpg
+    label: "Fig. 4"
+    caption: "Angélica Serech, *Mi historia en nudos, al dorso de mi güipil* (My Story in Knots, on the Reverse of My Huipil), Guatemala, 2021. Backstrap loom and vertical loom lattice, brocade, human hair, and embroidery on wooden rod, 6 ft. 6 3/4 in. × 13 ft. 1 1/2 in. (200 × 400 cm). La Galería Rebelde, Guatemala City, Guatemala. © Angélica Serech. Courtesy of the artist and La Galería Rebelde."
+    alt: "A large orange textile hangs from the ceiling in a white gallery. Across its surface are different woven textures and knotted strands."
+   
+  - id: rpalacios-fig-5
+    src: figures/inline/rpalacios-fig-5.jpg
+    label: "Fig. 5"
+    caption: "Poetry reading by Enriqueta Lúnez in San Cristóbal de las Casas, Chiapas, May 20, 2018. Courtesy of Paul Worley."
+    alt: "Two people are seated on a stage behind a table draped with colorful textiles. A woman holding many woven garments stands next to the stage and watches on."
+     
+  - id: rpalacios-fig-6
+    src: figures/inline/rpalacios-fig-6.jpg
+    label: "Fig. 6"
+    caption: "Marilyn Boror Bor, *Monumento vivo* (Living Monument), Guatemala, 2021. Performance, Collection of the artist. © Marilyn Boror Bor. Photo by José Oquendo."
+    alt: "A woman stands on a concrete pedestal with her feet submerged in concrete. She wears intricately woven textiles and looks straight ahead with her hands clasped in front of her."
+    
+  - id: rpalacios-fig-7
+    src: figures/inline/rpalacios-fig-7.jpg
+    label: "Fig. 7"
+    caption: "Comunidad colectivo Tz’unun Ya’, 2023. "
+    alt: "Many women walk in a single line, carrying woven baskets filled with plastic trash on their heads."
+     
