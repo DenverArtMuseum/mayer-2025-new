@@ -136,3 +136,46 @@ figure_list:
     label: "Fig. 11"
     caption: "Maya elders with the next generation. Photograph by author."
     alt: "Three women sit on a concrete bench dressed in vibrantly embroidered dresses. The woman in the middle holds a small child on her lap."
+  
+  - id: mjuracan-fig-1
+    src: figures/inline/mjuracan-fig-1.jpg
+    label: "Fig. 1"
+    caption: "Maya Juracán and Victoria Lyall at the 2025 Mayer Center Symposium, October 31, 2025."
+    alt: "Two women are seated on a stage holding microphones. The woman on the left is speaking and the other is looking on with a smile."
+  
+  - id: mjuracan-fig-2
+    src: figures/inline/mjuracan-fig-2.jpg
+    label: "Fig. 2"
+    caption: "Samuel Simón Calí, *Cultura Indígena*, Guatemala, 1996. Oil on canvas, 6 1/4 × 7 3/4 in. (15.8 × 19.7 cm). Courtesy of Fundación Paiz."
+    alt: "A painting of a man standing by an art easel with paints and brush in hand. He is painting a masked figure wearing brightly colored textiles. A small child to his right puts his hand on the man’s leg."
+  
+  - id: mjuracan-fig-3
+    src: figures/inline/mjuracan-fig-3.jpg
+    label: "Fig. 3"
+    caption: "Diego Isaias Hernández Mendez, *Autorretrato pintando las tragedias del huaracan Mitch en Guatemala en 1998* (Self-Portrait Painting the Tragedies of Hurrican Mitch in Guatemala in 1998), Guatemala, 2020. Courtesy of the Fondo Collection and Diego Ventura Puac-Coyoy."
+    alt: "A painting shows a man rendered in a life-like style who is painting stylized figures. The figures he is painting are tumbling over each other among floodwaters and debris."
+    
+  - id: mjuracan-fig-4
+    src: figures/inline/mjuracan-fig-4.jpg
+    label: "Fig. 4"
+    caption: "María Joaquina Lastros, *Regreso de un entierro*, Chinautla, Guatemala."
+    alt: "A photo of a painting depicting a group of women and some men who look directly forward. They are surrounded by white buildings on either side of a street and large mountains are visible in the background."
+    
+  - id: mjuracan-fig-5
+    src: figures/inline/mjuracan-fig-5.jpg
+    label: "Fig. 5"
+    caption: "Photo of exhibition opening for *Antes de que nos nombraran, ya teníamos nombre*. Ministry of Culture, Dr. Rigoberta Menchú Tum, and Maya Juracan, November 20, 2024."
+    alt: "Four people smile while holding up pieces of a blue and white striped ribbon."
+    
+  - id: mjuracan-fig-6
+    src: figures/inline/mjuracan-fig-6.jpg
+    label: "Fig. 6"
+    caption: "Jeff Cán Xicay, *Tejamos nuestro futuro* (Weaving Our Future), Pictured at the 2023 Bienal en Resistencia, Guatemala City, Guatemala, 2023. © Jeff Cán Xicay. Photo courtesy of Maya Juracán."
+    alt: "Two women are seated on a stage holding microphones. The woman on the left is speaking and the other is looking on with a smile."
+    
+  - id: mjuracan-fig-7
+    src: figures/inline/mjuracan-fig-7.jpg
+    label: "Fig. 7"
+    caption: "PH Joel, *Artefacto contra el olvido I* (Artifact Against Forgetting I), Guatemala, 2025. Mixed media made from objects of daily and ritual use of the peoples of the Lacandon Forest, 11 3/4 × 13 × 14 3/4 in. (30 × 33 × 37.5 cm). © PH Joel."
+    alt: "A sculpture sits on a white pedestal. It is an assemblage of organic materials surrounding an armadillo shell. Hair-like strands hang down from the top of the pedestal."
+  

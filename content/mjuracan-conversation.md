@@ -7,6 +7,8 @@ contributor:
     - id: mjuracan
 ---
 
+{% figure 'mjuracan-fig-1' 'is-pulled-left' %}
+
 In Our Own Words: A Conversation Between Victoria Lyall and Maya Juracán Below, Victoria Lyall, co-curator of *To Take Back Our Breath: Maya Women Across Time*, interviews independent curator and scholar, Maya Juracán (fig. 1)*.* Based in Guatemala City, Juracán, a curator, educator, writer, and researcher, focuses on contemporary Central American art through a community-based and activist lens. In 2018, she co-curated the 21st Bienal de Arte Paiz with Gerardo Mosquera and Laura Wellen. Her practice explores questions of feminism, resistance, and art theory and includes initiatives such as Proyecto 44, Bienal en Resistencia, and La Revuelta. Most recently she joined Espacio Artístico MUY based in San Cristobal Chiapas as artistic director. She is currently a professor of contemporary art history at the Universidad Francisco Marroquín in Guatemala. The following conversation was conducted in both English and Spanish and has been translated fully into English. Its content has been edited for clarity and legibility.
 
 **Beginnings and the Emergence of Proyecto ’44**
@@ -35,11 +37,15 @@ And then I learned about Diego Ventura Puac and Anny Puac—two siblings who are
 
 And that’s very, very important because it \[represents\] another perspective. So, I invited them to the Fundación Paiz to engage with the Paiz collection. And that was very interesting. I already knew the collection of Fundación Paiz, and I was struggling with some of the pieces.
 
+{% figure 'mjuracan-fig-2' 'is-pulled-right' %}
+
 So, Diego started to look at all the pieces, and he pointed to a self-portrait by Samuel Simón Calí, \[an Indigenous Maya\] painter, and this was a significant painting because he is painting himself painting (fig. 2). This is important in communities because he is saying, “Hey, look, I’m a painter.” But because you can see corn \[drying\] over there in the corner, he is also declaring, “But I work in the ground too.” In other words, he has land and he farms; he cultivates corn.
 
 So \[this painting makes clear\] this duality, an understanding that in our communities there are different ways of being, of identity. I am a painter, but at the same time I work the land, and that’s what the artist wanted to show.
 
 But notice the painting within the painting, “Bailador del Torito.” It’s a very important work that speaks to the festival of the patron saint of Chichicastenango (Chuwila′), which is now in the Ventura Puac-Coyoy collection. It made me ask: How can we see the two perspectives of a collector? How can you see a different way of understanding Indigenous art? Arte de los pueblos originarios \[art of the first peoples\]?
+
+{% figure 'mjuracan-fig-3' 'is-pulled-left' %}
 
 Diego Isaías is a really amazing painter, but the important thing about this painter is he paints himself using the traditional tools of perspective, background, everything (fig. 3). Here, he’s painting Hurricane Mitch using a traditional perspective and technique. What I discussed with Anny Puac and Diego Ventura Puac was that \[the artist\] wanted to say, “I know art techniques. I can paint. My decision is to paint according to the standards of my own region.” So that is a way of people speaking through paintings—different ways of acting, thinking, feeling, and being.
 
@@ -54,6 +60,8 @@ Diego Isaías is a really amazing painter, but the important thing about this pa
 So, I enter, and he starts to say, “Look, these amazing painters about modern art and everything—Carlos Mérida.” And I was really amazed. And then I saw a little closet, and I say, “What do you have here?” “Oh, maybe some painters.” So, I opened it because it was like with a *candado* \[padlock\]. And I open it and find more than three hundred pieces of art from Indigenous peoples, one after another after another.
 
 \[The artworks were\] in very poor condition, dusty and uncatalogued while the others were organized on neat shelves. And, here, I want to mention two things. Since I worked at Fundación Paiz, \[I saw\] how a private institution can collect and treat the works of Indigenous peoples or from what perspective you view them.
+
+{% figure 'mjuracan-fig-4' 'is-pulled-right' %}
 
 And in this, a state institution, how they viewed and how they literally had a padlock on the works of Indigenous peoples. . . This photo is very interesting because they started documenting my \[examination of the artworks\] (fig. 4). I asked them to bring me gloves. And they brought me kitchen gloves. I think that says a lot about the cultural system in Guatemala.
 
@@ -71,6 +79,8 @@ Instead of fighting or letting myself get mad, I put my energy \[elsewhere\]. I 
 
 This was important to me especially because this collection had been catalogued as *arte* *naif* \[naive art\].[^7] At the palace when they introduced me, they would say, “Ah, well, Maya is curating the naive art exhibition.” It didn't appeal to me politically.
 
+{% figure 'mjuracan-fig-5' 'is-pulled-left' %}
+
 We are not naive at all. We know what we are doing. We always know what we are doing. You call us naive because you don’t know. So, for me, \[it\] was really important, and we called this exhibition *Antes de que nos nombraran, ya teníamos nombre* (Before They Named Us, We Already Had a Name).[^8] It became really political because they were not proud about that title, and they asked me to change it (fig. 5).
 
 So, I asked that someone explain to me why I should change it. Guess what happened? Nobody had the courage. I don’t know, maybe they didn’t have time, but no one ever sat down with me.
@@ -82,6 +92,8 @@ The name was kept. For me, it was very, very important to complete this narrativ
 **Maya:** Yes, so I started—not to do research because it’s something many of us knew \[who these artists were\].
 
 Éster Miza is an artist from \[San Juan\] Comalapa who worked on all the murals at the entrance of Comalapa with the community. The murals tell the history of the genocide in that territory. I asked her if we could use some artworks for this exhibition. But I didn’t have any money. I had to make the money work, so I began to ask for support. I approached La Nueva Fábrica as well as many other people. “I’m doing this project. Can you support me?” That’s how I got the money.
+
+{% figure 'mjuracan-fig-6' 'is-pulled-right' %}
 
 Then I invited artist Jeff Cán Xicay to contribute a work titled *Tejamos nuestro futuro,* which had been developed for the Bienal en Resistencia \[Biennial in Resistance\], which was to be presented that year in Patzicia, but due to the electoral fraud in Guatemala, this piece emerged during the national strike to protest. For me, it was very important to say, “Well, now we are in the palace, we put that textile over there.” I put it right \[in front\], so when you entered the palace, you saw *Tejamos nuestro futuro* (fig. 6).
 
@@ -132,6 +144,8 @@ So, Margarita, Martha Alejandro, Saúl Kak, Joel, Maruch Méndez—all of these 
 **Maya:** The collective exercise brought us to this moment of saying, “Well, what do we need? What are we thinking? The ideas we had at the beginning don’t lead us to the ideas we have now. And how are we going to build this collective memory?” And I wanted to show this work \[by PH Joel\] titled *Artefacto contra el Olvido* (Artifact against forgetting). Sometimes they tell us, “Ah, well, the exhibition is about memory. You have to talk about memory.” And you respond, “I am memory, right?”
 
 **Victoria:** Is that where the title of the show came from? *La memoria como dispositivo: No trabajamos con el tema de la memoria, la memoria es parte de nuestra identidad* (Memory as a device: We do not work with the theme of memory, memory is part of our identity).
+
+{% figure 'mjuracan-fig-7' 'is-pulled-left' %}
 
 **Maya:** Memory is not a theme. It’s our political responsibility as individuals. Joel’s piece is a device for not forgetting the past, and everyone saw it as a sculpture. I loved the moment when at Material, an art fair in Mexico City, Joel decides to put on the helmet (fig. 7). And I said to him, “But what are you doing?” And he tells me, “Yes, that’s why I did it, right? Because they’re tools. They’re made with scraps I found at the Lacandona fair.” He had these entities or beings inside the helmet—like this small one—and they had USB flash drive earrings, which I felt completed the circle of people who keep the memory.
 
