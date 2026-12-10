@@ -1,75 +1,4 @@
 figure_list:
-  - id: mfew-fig-1
-    src: figures/inline/mfew-fig-1.jpg
-    label: "Fig. 1"
-    caption: "Inquisition document mentioning María García, 1705. Inquisición, Volumen 729, Expediente 4, Foja 342. Archivo General de la Nación, Mexico City."
-    alt: "A page from an old book with yellowed paper and text scrawled in black ink. Words from the reverse bleed through, making it difficult to read."
-
-  - id: mfew-fig-2
-    src: figures/inline/mfew-fig-2.jpg
-    label: "Fig. 2"
-    caption: "Francisco Hernández, Rerum medicarum Novae Hispane thesauraus, seu, Plantarum animaliummineralium, Mexicanorum historia, 193. Rome: Ex typographeio Vitais Mascardi, 1651."
-    alt: "A page from an old book with drawn diagrams of leafy plants on the left and printed text in Spanish on the right."
-
-  - id: mfew-fig-3
-    src: figures/inline/mfew-fig-3.jpg
-    label: "Fig. 3"
-    caption: "Bernardino de Sahagún, Florentine Codex, Book 11, page 144. Getty Digital Florentine Codex."
-    alt: "A page from an old book with two columns of handwritten text. Plant diagrams illustrated in color are inserted between paragraphs."
-
-  - id: rjoyce-fig-1
-    src: figures/inline/rjoyce-fig-1.jpg
-    label: "Fig. 1"
-    caption: "Lintel 1, Yaxchilán, Mexico, 752 CE. Limestone, 32¼ × 37 in. (82 × 94 cm). Drawing by Ian Graham. © President and Fellows of Harvard College, Peabody Museum of Archaeology and Ethnology, 2004.15.6.5.1."
-    alt: "A line drawing shows two figures standing in profile, surrounded by hieroglyphic writing. The female figure on the right holds a bundle."
-  
-  - id: rjoyce-fig-2
-    src: figures/inline/rjoyce-fig-2.jpg
-    label: "Fig. 2"
-    caption: "Stela 1, back, Piedras Negras, Guatemala, 706 CE. Limestone, 166⅛ × 50 in. (4.22  × 1.27 m). Drawing by David Stuart. © President and Fellows of Harvard College, Peabody Museum of Archaeology and Ethnology, 2004.15.6.19.1."
-    alt: "A woman in a huipil blouse and a very large, feathered headdress stands in a frontal pose. There is hieroglyphic text above her surrounding her headdress."
-
-  - id: rjoyce-fig-3
-    src: figures/inline/rjoyce-fig-3.jpg
-    label: "Fig. 3"
-    caption: "Ulua Polychrome cylinder vessel showing a woman holding a vessel as part of a ceremony, Ulua Valley, Honduras, 750–850 CE. Ceramic, Museo de Antropología e Historia, San Pedro Sula. Photograph by Russell Sheptak."
-    alt: "A painted figure extends one arm up and the other forward, leaning forward slightly. The broken vessel is orange, red, and black."
-
-  - id: rjoyce-fig-4
-    src: figures/inline/rjoyce-fig-4.jpg
-    label: "Fig. 4"
-    caption: "Ulua figurine of a woman and man, Campo Dos site, Honduras, 700–850 CE. Ceramic, 4⅛ × 3½ in. maximum width (10.5 × 9 cm maximum width). National Museum of the American Indian, Smithsonian Institution (18/2301). Photo by NMAI Photo Services."
-    alt: "A figurine in three-quarters view on a black background. Two figures depicted in unglazed clay stand side by side."
-
-  - id: rjoyce-fig-5
-    src: figures/inline/rjoyce-fig-5.jpg
-    label: "Fig. 5"
-    caption: "Near life-size sculpture of a woman engaged in ritual dance, Currusté, Honduras, 700–850 CE. Ceramic, Partially restored torso 33½ in. (85 cm) tall; maximally restored over 55 in. (140 cm); maximum width 17¾ in. (45 cm). Photograph by Jeanne Lopiparo."
-    alt: "A large clay sculpture of a female torso in three-quarters view on a black background. The torso has broken at the arms and neck."
-
-  - id: rjoyce-fig-6
-    src: figures/inline/rjoyce-fig-6.jpg
-    label: "Fig. 6"
-    caption: "Stela 34, El Perú-Waka', 692 CE. Limestone, 2.74 x 1.82 m (108⅛ x 71¾ in.). Cleveland Museum of Art. Used under Creative Commons CC0 1.0 Universal Deed."
-    alt: "A low-relief stone carving of a woman holding a shield in her left hand and a scepter in the other. A person of small stature to her right extends their hand to offer her something."
-
-  - id: rjoyce-fig-7
-    src: figures/inline/rjoyce-fig-7.jpg
-    label: "Fig. 7"
-    caption: "Figurine of feminine supernatural weaving, Jaina Island, Campeche, Mexico., 400–800 CE. Ceramic, 6 × 6¼ in. National Museum of the American Indian, Smithsonian Institution (23/2865). Photo by NMAI Photo Services."
-    alt: "A clay sculpture depicts a woman seated with legs crossed at a loom. Her outstretched hands are resting on a bar over the threads."
-    
-  - id: rjoyce-fig-8
-    src: figures/inline/rjoyce-fig-8.jpg
-    label: "Fig. 8"
-    caption: "Stela 24, front, Naranjo, Guatemala, 702 CE. Limestone, 75⅝ × 34¼ × 12⅝ in. (192 × 87 × 32 cm). © President and Fellows of Harvard College, Peabody Museum of Archaeology and Ethnology, 2004.15.6.2.45."
-    alt: "A line drawing depicts a woman standing on top of a prisoner. She wears ornate clothing and holds a basket of glyphs and symbols in her hands."
-    
-  - id: rjoyce-fig-9
-    src: figures/inline/rjoyce-fig-9.jpg
-    label: "Fig. 9"
-    caption: "Fragmented figurine of woman carrying a jar, Cerro Palenque, Honduras, 850–950 CE. Ceramic, Restored height 13–15 cm; preserved width 8 cm. Drawing by Than Saffel."
-    alt: "A line drawing of a sculpture in pieces. Visible are a large headpiece, round earrings, an outstretched arm, and fragmented lower body."
       
   - id: bcastellanos-fig-1
     src: figures/inline/bcastellanos-fig-1.jpg
@@ -136,6 +65,24 @@ figure_list:
     label: "Fig. 11"
     caption: "Maya elders with the next generation. Photograph by author."
     alt: "Three women sit on a concrete bench dressed in vibrantly embroidered dresses. The woman in the middle holds a small child on her lap."
+
+  - id: mfew-fig-1
+    src: figures/inline/mfew-fig-1.jpg
+    label: "Fig. 1"
+    caption: "Inquisition document mentioning María García, 1705. Inquisición, Volumen 729, Expediente 4, Foja 342. Archivo General de la Nación, Mexico City."
+    alt: "A page from an old book with yellowed paper and text scrawled in black ink. Words from the reverse bleed through, making it difficult to read."
+
+  - id: mfew-fig-2
+    src: figures/inline/mfew-fig-2.jpg
+    label: "Fig. 2"
+    caption: "Francisco Hernández, Rerum medicarum Novae Hispane thesauraus, seu, Plantarum animaliummineralium, Mexicanorum historia, 193. Rome: Ex typographeio Vitais Mascardi, 1651."
+    alt: "A page from an old book with drawn diagrams of leafy plants on the left and printed text in Spanish on the right."
+
+  - id: mfew-fig-3
+    src: figures/inline/mfew-fig-3.jpg
+    label: "Fig. 3"
+    caption: "Bernardino de Sahagún, Florentine Codex, Book 11, page 144. Getty Digital Florentine Codex."
+    alt: "A page from an old book with two columns of handwritten text. Plant diagrams illustrated in color are inserted between paragraphs."
   
   - id: mjuracan-fig-1
     src: figures/inline/mjuracan-fig-1.jpg
@@ -179,48 +126,6 @@ figure_list:
     caption: "PH Joel, *Artefacto contra el olvido I* (Artifact Against Forgetting I), Guatemala, 2025. Mixed media made from objects of daily and ritual use of the peoples of the Lacandon Forest, 11 3/4 × 13 × 14 3/4 in. (30 × 33 × 37.5 cm). © PH Joel."
     alt: "A sculpture sits on a white pedestal. It is an assemblage of organic materials surrounding an armadillo shell. Hair-like strands hang down from the top of the pedestal."
   
-  - id: rpalacios-fig-1
-    src: figures/inline/rpalacios-fig-1.jpg
-    label: "Fig. 1"
-    caption: "*Día de la mujer 2017 en la Ciudad de Guatemala* (2017 Women's Day in Guatemala City), 2017."
-    alt: "Women with fists in the air carry a vinyl protest banner. It says, in Spanish, “Indigenous women ask the State for protection of our Maya textiles and dress"
-   
-  - id: rpalacios-fig-2
-    src: figures/inline/rpalacios-fig-2.jpg
-    label: "Fig. 2"
-    caption: "Triqui textile, 2026. Courtesy of Paul Worley."
-    alt: "A white textile with black vertical stripes and colorful geometric embroidery."
-  
-  - id: rpalacios-fig-3
-    src: figures/inline/rpalacios-fig-3.jpg
-    label: "Fig. 3"
-    caption: "Weaving from Tsotsil cooperative, 2026. Courtesy of Paul Worley."
-    alt: "A blue textile embroidered with an image of a masked woman with pigtails and the words, “When a woman rises no man is left behind"
-       
-  - id: rpalacios-fig-4
-    src: figures/inline/rpalacios-fig-4.jpg
-    label: "Fig. 4"
-    caption: "Angélica Serech, *Mi historia en nudos, al dorso de mi güipil* (My Story in Knots, on the Reverse of My Huipil), Guatemala, 2021. Backstrap loom and vertical loom lattice, brocade, human hair, and embroidery on wooden rod, 6 ft. 6 3/4 in. × 13 ft. 1 1/2 in. (200 × 400 cm). La Galería Rebelde, Guatemala City, Guatemala. © Angélica Serech. Courtesy of the artist and La Galería Rebelde."
-    alt: "A large orange textile hangs from the ceiling in a white gallery. Across its surface are different woven textures and knotted strands."
-   
-  - id: rpalacios-fig-5
-    src: figures/inline/rpalacios-fig-5.jpg
-    label: "Fig. 5"
-    caption: "Poetry reading by Enriqueta Lúnez in San Cristóbal de las Casas, Chiapas, May 20, 2018. Courtesy of Paul Worley."
-    alt: "Two people are seated on a stage behind a table draped with colorful textiles. A woman holding many woven garments stands next to the stage and watches on."
-     
-  - id: rpalacios-fig-6
-    src: figures/inline/rpalacios-fig-6.jpg
-    label: "Fig. 6"
-    caption: "Marilyn Boror Bor, *Monumento vivo* (Living Monument), Guatemala, 2021. Performance, Collection of the artist. © Marilyn Boror Bor. Photo by José Oquendo."
-    alt: "A woman stands on a concrete pedestal with her feet submerged in concrete. She wears intricately woven textiles and looks straight ahead with her hands clasped in front of her."
-    
-  - id: rpalacios-fig-7
-    src: figures/inline/rpalacios-fig-7.jpg
-    label: "Fig. 7"
-    caption: "Comunidad colectivo Tz’unun Ya’, 2023."
-    alt: "Many women walk in a single line, carrying woven baskets filled with plastic trash on their heads."
-         
   - id: mmartinez-fig-1
     src: figures/inline/mmartinez-fig-1.png
     label: "Fig. 1"
@@ -274,4 +179,173 @@ figure_list:
     label: "Fig. 9" 
     caption: "Säsäknichim Martínez, *El poder de la energía femenina* (The Power of Feminine Energy), Huixtán, Chiapas, México, 2022. Textile intervention, Photography credit © Säsäknichim Martínez."
     alt: "A photograph of a group of women and girls in traditional Maya dress standing with the author in front of artwork."    
+
+  - id: mrich-fig-1
+    label: "Fig. 1"
+    src: figures/inline/mrich-fig-1.jpg
+    caption: "Dr. Christina Halperin takes measurements at a dig, Ucanal, Guatemala, 2023. Courtesy of Christina Halperin."
+    alt: A woman is seated in a pit dug into the rainforest floor, holding a tape measure up to a section of the excavation
+
+  - id: mrich-fig-2
+    label: "Fig. 2"
+    src: figures/inline/mrich-fig-2.jpg
+    caption: ""
+    alt: Three women pose smiling in front of an ancient ruined building
+
+  - id: mrich-fig-3
+    label: "Fig. 3"
+    src: figures/inline/mrich-fig-3.jpg
+    caption: "Front Face of a Stela (Free-Standing Stone with Relief), El Perú-Waka', Petén, Guatemala., 692 CE. Limestone, 108 1/18 × 71 3/4 in. (274.4 × 182.3 cm). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1967.29 Image courtesy of the Cleveland Museum of Art."
+    alt: A standing woman looks to her right in profile, wearing ornate clothing and surrounded by hieroglyphic writing. A person of small stature stands to her right.
+
+  - id: mrich-fig-4
+    label: "Fig. 4"
+    src: figures/inline/mrich-fig-4.jpg
+    caption: "Stela with a Ruler, El Perú-Waka', Petén, Guatemala., 692 CE. Limestone, 107 3/8 × 68 3/8 in. (272.7 × 173.7 cm). Kimbell Art Museum, AP 1970.02."
+    alt: A man dressed in a large headdress, beaded jade jewelry, and a mask with a long snout looks to his right in profile.
+
+  - id: mrich-fig-5
+    label: "Fig. 5"
+    src: figures/inline/mrich-fig-5.jpg
+    caption: "La Corona Panel 6, Saknikte’ (La Corona), Petén, Guatemala, 731 CE. Limestone, 28 15/16 × 28 13/16 × 2 1/4 in. (73.5 × 73.19 × 5.72 cm). Dallas Museum of Art, The Eugene and Margaret McDermott Art Fund, Inc., in honor of Mr. and Mrs. Frederick M. Mayer, 1988.15.McD."
+    alt: A stone monument carved in low relief. Among hieroglyphic text and architectural elements, two women standing on platforms face each other.
+
+  - id: mrich-fig-6
+    label: "Fig. 6"
+    src: figures/inline/mrich-fig-6.jpg
+    caption: "Murals of the southeast corner of Chiik Nahb Structure Sub 1-4, Calakmul, Petén, Guatemala, 420–620 CE. Photograph by Gene Ware/Proyecto Arqueológico de Calakmul."
+    alt: A woman sitting in front of a large bowl holds a plate of food. A man sitting across from her is eating or drinking.
+
+  - id: mrich-fig-7
+    label: "Fig. 7"
+    src: figures/inline/mrich-fig-7.jpg
+    caption: "Ocarina in the Form of a Female Figure with Monkey and Child, Alta Verapaz region, Guatemala, 550–950 CE. Ceramic with pigment applied after firing, 13 1/2 × 11 ×5 1/2 in. (34.3 × 28 × 14 cm). Denver Art Museum Collection: Gift of Exeter Drilling Company and Mr. and Mrs. Morris A. Long, 1979.3."
+    alt: A clay sculpture of a woman sitting cross-legged and holding a child in her left arm and a small monkey in the other. Her face is painted red and her clothing and headdress are painted blue.
+
+  - id: mrich-fig-8
+    label: "Fig. 8"
+    src: figures/inline/mrich-fig-8.jpg
+    caption: "Jar Belonging to Lady Kʹabel, El Perú-Wakaʹ, Petén, Guatemala, c. 692 CE. Alabaster and red pigment, Museo Nacional de Arqueología y Etnología, Guatemala City. Photo by Denise Pimentel Vasquez."
+    alt: A rounded stone object with carved hieroglyphic writing. Red pigment highlights the incised lines of the glyphs.
+
+  - id: mrich-fig-9
+    label: "Fig. 9"
+    src: figures/inline/mrich-fig-9.jpg
+    caption: "Detail of Wall Panel Depicting Ix K'an Bolon (Lady Yellow Nine) in Ritual Dress, Pomoná, Tabasco, Mexico, c. 692 CE. Limestone, stucco, and pigment, 86 3/4 × 30 1/4 × 6 in. (220.4 cm × 76.8 cm × 15.2 cm). Dallas Museum of Art, Foundation for the Arts Collection, gift of Mr. and Mrs. James H. Clark, 1968.39.FA."
+    alt: A vertical standing stone carved in low relief. A woman in profile looks to her left while wearing an ornate feathered headdress and holding a scepter.
+  
+  - id: mrich-fig-10
+    label: "Fig. 10"
+    src: figures/inline/mrich-fig-10.jpg
+    caption: "Detail of Front Face of a Stela (Free-Standing Stone with Relief), showing one scribe’s name, El Perú-Waka', Petén, Guatemala., 692 CE. Limestone, 108 1/18 × 71 3/4 in. (274.4 × 182.3 cm). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1967.29 Image courtesy of the Cleveland Museum of Art."
+    alt: A flat limestone surface with two Maya glyphs carved in low relief.
+
+  - id: mrich-fig-11
+    label: "Fig. 11"
+    src: figures/inline/mrich-fig-11.jpg
+    caption: "A large jade head pendant pictured in-situ at Ucanal, Guatemala, 2016. Courtesy of Christina Halperin. Photo by Ryan Mongelluzzo.."
+    alt: An oval-shaped green stone carved with a face sits half-buried in soil within a broken ceramic vessel.
+
+  - id: mrich-fig-12
+    label: "Fig. 12"
+    src: figures/inline/mrich-fig-12.jpg
+    caption: "'Resurrection Scene from the Tomb of an Unknown Ruler, El Perú-Waka'', Petén, Guatemala., 600–650 CE. Ceramic, Museo Nacional de Arqueología y Etnología, Guatemala City.'"
+    alt: Twenty-three ceramic figurines painted in red, white, and black are arranged in a circle on a black background.
+
+  - id: rjoyce-fig-1
+    src: figures/inline/rjoyce-fig-1.jpg
+    label: "Fig. 1"
+    caption: "Lintel 1, Yaxchilán, Mexico, 752 CE. Limestone, 32¼ × 37 in. (82 × 94 cm). Drawing by Ian Graham. © President and Fellows of Harvard College, Peabody Museum of Archaeology and Ethnology, 2004.15.6.5.1."
+    alt: "A line drawing shows two figures standing in profile, surrounded by hieroglyphic writing. The female figure on the right holds a bundle."
+  
+  - id: rjoyce-fig-2
+    src: figures/inline/rjoyce-fig-2.jpg
+    label: "Fig. 2"
+    caption: "Stela 1, back, Piedras Negras, Guatemala, 706 CE. Limestone, 166⅛ × 50 in. (4.22  × 1.27 m). Drawing by David Stuart. © President and Fellows of Harvard College, Peabody Museum of Archaeology and Ethnology, 2004.15.6.19.1."
+    alt: "A woman in a huipil blouse and a very large, feathered headdress stands in a frontal pose. There is hieroglyphic text above her surrounding her headdress."
+
+  - id: rjoyce-fig-3
+    src: figures/inline/rjoyce-fig-3.jpg
+    label: "Fig. 3"
+    caption: "Ulua Polychrome cylinder vessel showing a woman holding a vessel as part of a ceremony, Ulua Valley, Honduras, 750–850 CE. Ceramic, Museo de Antropología e Historia, San Pedro Sula. Photograph by Russell Sheptak."
+    alt: "A painted figure extends one arm up and the other forward, leaning forward slightly. The broken vessel is orange, red, and black."
+
+  - id: rjoyce-fig-4
+    src: figures/inline/rjoyce-fig-4.jpg
+    label: "Fig. 4"
+    caption: "Ulua figurine of a woman and man, Campo Dos site, Honduras, 700–850 CE. Ceramic, 4⅛ × 3½ in. maximum width (10.5 × 9 cm maximum width). National Museum of the American Indian, Smithsonian Institution (18/2301). Photo by NMAI Photo Services."
+    alt: "A figurine in three-quarters view on a black background. Two figures depicted in unglazed clay stand side by side."
+
+  - id: rjoyce-fig-5
+    src: figures/inline/rjoyce-fig-5.jpg
+    label: "Fig. 5"
+    caption: "Near life-size sculpture of a woman engaged in ritual dance, Currusté, Honduras, 700–850 CE. Ceramic, Partially restored torso 33½ in. (85 cm) tall; maximally restored over 55 in. (140 cm); maximum width 17¾ in. (45 cm). Photograph by Jeanne Lopiparo."
+    alt: "A large clay sculpture of a female torso in three-quarters view on a black background. The torso has broken at the arms and neck."
+
+  - id: rjoyce-fig-6
+    src: figures/inline/rjoyce-fig-6.jpg
+    label: "Fig. 6"
+    caption: "Stela 34, El Perú-Waka', 692 CE. Limestone, 2.74 x 1.82 m (108⅛ x 71¾ in.). Cleveland Museum of Art. Used under Creative Commons CC0 1.0 Universal Deed."
+    alt: "A low-relief stone carving of a woman holding a shield in her left hand and a scepter in the other. A person of small stature to her right extends their hand to offer her something."
+
+  - id: rjoyce-fig-7
+    src: figures/inline/rjoyce-fig-7.jpg
+    label: "Fig. 7"
+    caption: "Figurine of feminine supernatural weaving, Jaina Island, Campeche, Mexico., 400–800 CE. Ceramic, 6 × 6¼ in. National Museum of the American Indian, Smithsonian Institution (23/2865). Photo by NMAI Photo Services."
+    alt: "A clay sculpture depicts a woman seated with legs crossed at a loom. Her outstretched hands are resting on a bar over the threads."
+    
+  - id: rjoyce-fig-8
+    src: figures/inline/rjoyce-fig-8.jpg
+    label: "Fig. 8"
+    caption: "Stela 24, front, Naranjo, Guatemala, 702 CE. Limestone, 75⅝ × 34¼ × 12⅝ in. (192 × 87 × 32 cm). © President and Fellows of Harvard College, Peabody Museum of Archaeology and Ethnology, 2004.15.6.2.45."
+    alt: "A line drawing depicts a woman standing on top of a prisoner. She wears ornate clothing and holds a basket of glyphs and symbols in her hands."
+    
+  - id: rjoyce-fig-9
+    src: figures/inline/rjoyce-fig-9.jpg
+    label: "Fig. 9"
+    caption: "Fragmented figurine of woman carrying a jar, Cerro Palenque, Honduras, 850–950 CE. Ceramic, Restored height 13–15 cm; preserved width 8 cm. Drawing by Than Saffel."
+    alt: "A line drawing of a sculpture in pieces. Visible are a large headpiece, round earrings, an outstretched arm, and fragmented lower body."
+  
+  - id: rpalacios-fig-1
+    src: figures/inline/rpalacios-fig-1.jpg
+    label: "Fig. 1"
+    caption: "*Día de la mujer 2017 en la Ciudad de Guatemala* (2017 Women's Day in Guatemala City), 2017."
+    alt: "Women with fists in the air carry a vinyl protest banner. It says, in Spanish, “Indigenous women ask the State for protection of our Maya textiles and dress"
+   
+  - id: rpalacios-fig-2
+    src: figures/inline/rpalacios-fig-2.jpg
+    label: "Fig. 2"
+    caption: "Triqui textile, 2026. Courtesy of Paul Worley."
+    alt: "A white textile with black vertical stripes and colorful geometric embroidery."
+  
+  - id: rpalacios-fig-3
+    src: figures/inline/rpalacios-fig-3.jpg
+    label: "Fig. 3"
+    caption: "Weaving from Tsotsil cooperative, 2026. Courtesy of Paul Worley."
+    alt: "A blue textile embroidered with an image of a masked woman with pigtails and the words, “When a woman rises no man is left behind"
        
+  - id: rpalacios-fig-4
+    src: figures/inline/rpalacios-fig-4.jpg
+    label: "Fig. 4"
+    caption: "Angélica Serech, *Mi historia en nudos, al dorso de mi güipil* (My Story in Knots, on the Reverse of My Huipil), Guatemala, 2021. Backstrap loom and vertical loom lattice, brocade, human hair, and embroidery on wooden rod, 6 ft. 6 3/4 in. × 13 ft. 1 1/2 in. (200 × 400 cm). La Galería Rebelde, Guatemala City, Guatemala. © Angélica Serech. Courtesy of the artist and La Galería Rebelde."
+    alt: "A large orange textile hangs from the ceiling in a white gallery. Across its surface are different woven textures and knotted strands."
+   
+  - id: rpalacios-fig-5
+    src: figures/inline/rpalacios-fig-5.jpg
+    label: "Fig. 5"
+    caption: "Poetry reading by Enriqueta Lúnez in San Cristóbal de las Casas, Chiapas, May 20, 2018. Courtesy of Paul Worley."
+    alt: "Two people are seated on a stage behind a table draped with colorful textiles. A woman holding many woven garments stands next to the stage and watches on."
+     
+  - id: rpalacios-fig-6
+    src: figures/inline/rpalacios-fig-6.jpg
+    label: "Fig. 6"
+    caption: "Marilyn Boror Bor, *Monumento vivo* (Living Monument), Guatemala, 2021. Performance, Collection of the artist. © Marilyn Boror Bor. Photo by José Oquendo."
+    alt: "A woman stands on a concrete pedestal with her feet submerged in concrete. She wears intricately woven textiles and looks straight ahead with her hands clasped in front of her."
+    
+  - id: rpalacios-fig-7
+    src: figures/inline/rpalacios-fig-7.jpg
+    label: "Fig. 7"
+    caption: "Comunidad colectivo Tz’unun Ya’, 2023."
+    alt: "Many women walk in a single line, carrying woven baskets filled with plastic trash on their heads."
+         
+      
