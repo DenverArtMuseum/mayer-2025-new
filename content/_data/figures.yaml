@@ -1,73 +1,277 @@
 figure_list:
-  - id: few-fig-1
+  - id: mfew-fig-1
     src: figures/inline/mfew-fig-1.jpg
     label: "Fig. 1"
     caption: "Inquisition document mentioning María García, 1705. Inquisición, Volumen 729, Expediente 4, Foja 342. Archivo General de la Nación, Mexico City."
     alt: "A page from an old book with yellowed paper and text scrawled in black ink. Words from the reverse bleed through, making it difficult to read."
 
-  - id: few-fig-2
+  - id: mfew-fig-2
     src: figures/inline/mfew-fig-2.jpg
     label: "Fig. 2"
     caption: "Francisco Hernández, Rerum medicarum Novae Hispane thesauraus, seu, Plantarum animaliummineralium, Mexicanorum historia, 193. Rome: Ex typographeio Vitais Mascardi, 1651."
     alt: "A page from an old book with drawn diagrams of leafy plants on the left and printed text in Spanish on the right."
 
-  - id: few-fig-3
+  - id: mfew-fig-3
     src: figures/inline/mfew-fig-3.jpg
     label: "Fig. 3"
     caption: "Bernardino de Sahagún, Florentine Codex, Book 11, page 144. Getty Digital Florentine Codex."
     alt: "A page from an old book with two columns of handwritten text. Plant diagrams illustrated in color are inserted between paragraphs."
 
-  - id: joyce-fig-1
+  - id: rjoyce-fig-1
     src: figures/inline/rjoyce-fig-1.jpg
     label: "Fig. 1"
     caption: "Lintel 1, Yaxchilán, Mexico, 752 CE. Limestone, 32¼ × 37 in. (82 × 94 cm). Drawing by Ian Graham. © President and Fellows of Harvard College, Peabody Museum of Archaeology and Ethnology, 2004.15.6.5.1."
     alt: "A line drawing shows two figures standing in profile, surrounded by hieroglyphic writing. The female figure on the right holds a bundle."
   
-  - id: joyce-fig-2
+  - id: rjoyce-fig-2
     src: figures/inline/rjoyce-fig-2.jpg
     label: "Fig. 2"
     caption: "Stela 1, back, Piedras Negras, Guatemala, 706 CE. Limestone, 166⅛ × 50 in. (4.22  × 1.27 m). Drawing by David Stuart. © President and Fellows of Harvard College, Peabody Museum of Archaeology and Ethnology, 2004.15.6.19.1."
     alt: "A woman in a huipil blouse and a very large, feathered headdress stands in a frontal pose. There is hieroglyphic text above her surrounding her headdress."
 
-  - id: joyce-fig-3
+  - id: rjoyce-fig-3
     src: figures/inline/rjoyce-fig-3.jpg
     label: "Fig. 3"
     caption: "Ulua Polychrome cylinder vessel showing a woman holding a vessel as part of a ceremony, Ulua Valley, Honduras, 750–850 CE. Ceramic, Museo de Antropología e Historia, San Pedro Sula. Photograph by Russell Sheptak."
     alt: "A painted figure extends one arm up and the other forward, leaning forward slightly. The broken vessel is orange, red, and black."
 
-  - id: joyce-fig-4
+  - id: rjoyce-fig-4
     src: figures/inline/rjoyce-fig-4.jpg
     label: "Fig. 4"
     caption: "Ulua figurine of a woman and man, Campo Dos site, Honduras, 700–850 CE. Ceramic, 4⅛ × 3½ in. maximum width (10.5 × 9 cm maximum width). National Museum of the American Indian, Smithsonian Institution (18/2301). Photo by NMAI Photo Services."
     alt: "A figurine in three-quarters view on a black background. Two figures depicted in unglazed clay stand side by side."
 
-  - id: joyce-fig-5
+  - id: rjoyce-fig-5
     src: figures/inline/rjoyce-fig-5.jpg
     label: "Fig. 5"
     caption: "Near life-size sculpture of a woman engaged in ritual dance, Currusté, Honduras, 700–850 CE. Ceramic, Partially restored torso 33½ in. (85 cm) tall; maximally restored over 55 in. (140 cm); maximum width 17¾ in. (45 cm). Photograph by Jeanne Lopiparo."
     alt: "A large clay sculpture of a female torso in three-quarters view on a black background. The torso has broken at the arms and neck."
 
-  - id: joyce-fig-6
+  - id: rjoyce-fig-6
     src: figures/inline/rjoyce-fig-6.jpg
     label: "Fig. 6"
     caption: "Stela 34, El Perú-Waka', 692 CE. Limestone, 2.74 x 1.82 m (108⅛ x 71¾ in.). Cleveland Museum of Art. Used under Creative Commons CC0 1.0 Universal Deed."
     alt: "A low-relief stone carving of a woman holding a shield in her left hand and a scepter in the other. A person of small stature to her right extends their hand to offer her something."
 
-  - id: joyce-fig-7
+  - id: rjoyce-fig-7
     src: figures/inline/rjoyce-fig-7.jpg
     label: "Fig. 7"
     caption: "Figurine of feminine supernatural weaving, Jaina Island, Campeche, Mexico., 400–800 CE. Ceramic, 6 × 6¼ in. National Museum of the American Indian, Smithsonian Institution (23/2865). Photo by NMAI Photo Services."
     alt: "A clay sculpture depicts a woman seated with legs crossed at a loom. Her outstretched hands are resting on a bar over the threads."
     
-  - id: joyce-fig-8
+  - id: rjoyce-fig-8
     src: figures/inline/rjoyce-fig-8.jpg
     label: "Fig. 8"
     caption: "Stela 24, front, Naranjo, Guatemala, 702 CE. Limestone, 75⅝ × 34¼ × 12⅝ in. (192 × 87 × 32 cm). © President and Fellows of Harvard College, Peabody Museum of Archaeology and Ethnology, 2004.15.6.2.45."
     alt: "A line drawing depicts a woman standing on top of a prisoner. She wears ornate clothing and holds a basket of glyphs and symbols in her hands."
     
-  - id: joyce-fig-9
+  - id: rjoyce-fig-9
     src: figures/inline/rjoyce-fig-9.jpg
     label: "Fig. 9"
     caption: "Fragmented figurine of woman carrying a jar, Cerro Palenque, Honduras, 850–950 CE. Ceramic, Restored height 13–15 cm; preserved width 8 cm. Drawing by Than Saffel."
     alt: "A line drawing of a sculpture in pieces. Visible are a large headpiece, round earrings, an outstretched arm, and fragmented lower body."
+      
+  - id: bcastellanos-fig-1
+    src: figures/inline/bcastellanos-fig-1.jpg
+    label: "Fig. 1"
+    caption: "A mural near the Cenote Dzalbay. Photograph by author."
+    alt: "A painting of a woman wearing an embroidered blouse flipping a tortilla on a comal next to a platter of produce. A raccoon peers over the side of the comal."
   
+  - id: bcastellanos-fig-2
+    src: figures/inline/bcastellanos-fig-2.jpg
+    label: "Fig. 2"
+    caption: "A mural in the plaza of Espita. Photograph by author."
+    alt: "A mural in a plaza on the wall just behind two benches. The mural depicts three women gathering water at a well."
+  
+  - id: bcastellanos-fig-3
+    src: figures/inline/bcastellanos-fig-3.jpg
+    label: "Fig. 3"
+    caption: "A woman walking to the mill. Photograph by author."
+    alt: "A photograph of a woman carrying a small bucket in one hand and a baby in the other."
+  
+  - id: bcastellanos-fig-4
+    src: figures/inline/bcastellanos-fig-4.jpg
+    label: "Fig. 4"
+    caption: "A marriage ceremony. Photograph by author."
+    alt: "A photograph of a man and woman holding up a document. The woman is wearing an embroidered blouse and shawl and the man is wearing all white and a hat."
+  
+  - id: bcastellanos-fig-5
+    src: figures/inline/bcastellanos-fig-5.jpg
+    label: "Fig. 5"
+    caption: "An *internado*. Photograph by author."
+    alt: "Two concrete blocks with a metal gate open to a driveway and property. Stone horse heads sit atop of each block."
+  
+  - id: bcastellanos-fig-6
+    src: figures/inline/bcastellanos-fig-6.jpg
+    label: "Fig. 6"
+    caption: "Preparing for the patron saint festival. Photograph by author."
+    alt: "A black-and-white photograph of two women and a man washing corn in large tin buckets next to a wooden structure."
+  
+  - id: bcastellanos-fig-7
+    src: figures/inline/bcastellanos-fig-7.jpg
+    label: "Fig. 7"
+    caption: "A migrant working as a chambermaid in Cancún. Photograph by author."
+    alt: "A woman in a beige uniform standing at the base of a staircase. She carries two bags in hand."
+  
+  - id: bcastellanos-fig-8
+    src: figures/inline/bcastellanos-fig-8.jpg
+    label: "Fig. 8"
+    caption: "Maya women in Colonia Mario Villanueva. Photograph by author."
+    alt: "Two women standing in front of a house constructed of mismatched wood panels and tarp."
+  
+  - id: bcastellanos-fig-9
+    src: figures/inline/bcastellanos-fig-9.jpg
+    label: "Fig. 9"
+    caption: "Demolished home in Colonia Mario Villanueva. Photograph by author."
+    alt: "A photograph with piles of debris in front of a wooden house."
+
+  - id: bcastellanos-fig-10
+    src: figures/inline/bcastellanos-fig-10.jpg
+    label: "Fig. 10"
+    caption: "Protesting on Avenida Tulum in downtown Cancún. Photograph by author."
+    alt: "A crowd of people with colorful umbrellas and signs marching along a cobblestone street. In front, a woman carries a yellow sign that reads in Spanish, “In Quintana Roo, there are more than 250 thousand citizens without homes."
+
+  - id: bcastellanos-fig-11
+    src: figures/inline/bcastellanos-fig-11.jpg
+    label: "Fig. 11"
+    caption: "Maya elders with the next generation. Photograph by author."
+    alt: "Three women sit on a concrete bench dressed in vibrantly embroidered dresses. The woman in the middle holds a small child on her lap."
+  
+  - id: mjuracan-fig-1
+    src: figures/inline/mjuracan-fig-1.jpg
+    label: "Fig. 1"
+    caption: "Maya Juracán and Victoria Lyall at the 2025 Mayer Center Symposium, October 31, 2025."
+    alt: "Two women are seated on a stage holding microphones. The woman on the left is speaking and the other is looking on with a smile."
+  
+  - id: mjuracan-fig-2
+    src: figures/inline/mjuracan-fig-2.jpg
+    label: "Fig. 2"
+    caption: "Samuel Simón Calí, *Cultura Indígena*, Guatemala, 1996. Oil on canvas, 6 1/4 × 7 3/4 in. (15.8 × 19.7 cm). Courtesy of Fundación Paiz."
+    alt: "A painting of a man standing by an art easel with paints and brush in hand. He is painting a masked figure wearing brightly colored textiles. A small child to his right puts his hand on the man’s leg."
+  
+  - id: mjuracan-fig-3
+    src: figures/inline/mjuracan-fig-3.jpg
+    label: "Fig. 3"
+    caption: "Diego Isaias Hernández Mendez, *Autorretrato pintando las tragedias del huaracan Mitch en Guatemala en 1998* (Self-Portrait Painting the Tragedies of Hurrican Mitch in Guatemala in 1998), Guatemala, 2020. Courtesy of the Fondo Collection and Diego Ventura Puac-Coyoy."
+    alt: "A painting shows a man rendered in a life-like style who is painting stylized figures. The figures he is painting are tumbling over each other among floodwaters and debris."
+    
+  - id: mjuracan-fig-4
+    src: figures/inline/mjuracan-fig-4.jpg
+    label: "Fig. 4"
+    caption: "María Joaquina Lastros, *Regreso de un entierro*, Chinautla, Guatemala."
+    alt: "A photo of a painting depicting a group of women and some men who look directly forward. They are surrounded by white buildings on either side of a street and large mountains are visible in the background."
+    
+  - id: mjuracan-fig-5
+    src: figures/inline/mjuracan-fig-5.jpg
+    label: "Fig. 5"
+    caption: "Photo of exhibition opening for *Antes de que nos nombraran, ya teníamos nombre*. Ministry of Culture, Dr. Rigoberta Menchú Tum, and Maya Juracan, November 20, 2024."
+    alt: "Four people smile while holding up pieces of a blue and white striped ribbon."
+    
+  - id: mjuracan-fig-6
+    src: figures/inline/mjuracan-fig-6.jpg
+    label: "Fig. 6"
+    caption: "Jeff Cán Xicay, *Tejamos nuestro futuro* (Weaving Our Future), Pictured at the 2023 Bienal en Resistencia, Guatemala City, Guatemala, 2023. © Jeff Cán Xicay. Photo courtesy of Maya Juracán."
+    alt: "Two women are seated on a stage holding microphones. The woman on the left is speaking and the other is looking on with a smile."
+    
+  - id: mjuracan-fig-7
+    src: figures/inline/mjuracan-fig-7.jpg
+    label: "Fig. 7"
+    caption: "PH Joel, *Artefacto contra el olvido I* (Artifact Against Forgetting I), Guatemala, 2025. Mixed media made from objects of daily and ritual use of the peoples of the Lacandon Forest, 11 3/4 × 13 × 14 3/4 in. (30 × 33 × 37.5 cm). © PH Joel."
+    alt: "A sculpture sits on a white pedestal. It is an assemblage of organic materials surrounding an armadillo shell. Hair-like strands hang down from the top of the pedestal."
+  
+  - id: rpalacios-fig-1
+    src: figures/inline/rpalacios-fig-1.jpg
+    label: "Fig. 1"
+    caption: "*Día de la mujer 2017 en la Ciudad de Guatemala* (2017 Women's Day in Guatemala City), 2017."
+    alt: "Women with fists in the air carry a vinyl protest banner. It says, in Spanish, “Indigenous women ask the State for protection of our Maya textiles and dress"
+   
+  - id: rpalacios-fig-2
+    src: figures/inline/rpalacios-fig-2.jpg
+    label: "Fig. 2"
+    caption: "Triqui textile, 2026. Courtesy of Paul Worley."
+    alt: "A white textile with black vertical stripes and colorful geometric embroidery."
+  
+  - id: rpalacios-fig-3
+    src: figures/inline/rpalacios-fig-3.jpg
+    label: "Fig. 3"
+    caption: "Weaving from Tsotsil cooperative, 2026. Courtesy of Paul Worley."
+    alt: "A blue textile embroidered with an image of a masked woman with pigtails and the words, “When a woman rises no man is left behind"
+       
+  - id: rpalacios-fig-4
+    src: figures/inline/rpalacios-fig-4.jpg
+    label: "Fig. 4"
+    caption: "Angélica Serech, *Mi historia en nudos, al dorso de mi güipil* (My Story in Knots, on the Reverse of My Huipil), Guatemala, 2021. Backstrap loom and vertical loom lattice, brocade, human hair, and embroidery on wooden rod, 6 ft. 6 3/4 in. × 13 ft. 1 1/2 in. (200 × 400 cm). La Galería Rebelde, Guatemala City, Guatemala. © Angélica Serech. Courtesy of the artist and La Galería Rebelde."
+    alt: "A large orange textile hangs from the ceiling in a white gallery. Across its surface are different woven textures and knotted strands."
+   
+  - id: rpalacios-fig-5
+    src: figures/inline/rpalacios-fig-5.jpg
+    label: "Fig. 5"
+    caption: "Poetry reading by Enriqueta Lúnez in San Cristóbal de las Casas, Chiapas, May 20, 2018. Courtesy of Paul Worley."
+    alt: "Two people are seated on a stage behind a table draped with colorful textiles. A woman holding many woven garments stands next to the stage and watches on."
+     
+  - id: rpalacios-fig-6
+    src: figures/inline/rpalacios-fig-6.jpg
+    label: "Fig. 6"
+    caption: "Marilyn Boror Bor, *Monumento vivo* (Living Monument), Guatemala, 2021. Performance, Collection of the artist. © Marilyn Boror Bor. Photo by José Oquendo."
+    alt: "A woman stands on a concrete pedestal with her feet submerged in concrete. She wears intricately woven textiles and looks straight ahead with her hands clasped in front of her."
+    
+  - id: rpalacios-fig-7
+    src: figures/inline/rpalacios-fig-7.jpg
+    label: "Fig. 7"
+    caption: "Comunidad colectivo Tz’unun Ya’, 2023."
+    alt: "Many women walk in a single line, carrying woven baskets filled with plastic trash on their heads."
+         
+  - id: mmartinez-fig-1
+    src: figures/inline/mmartinez-fig-1.png
+    label: "Fig. 1"
+    caption: "Collaborators by language group. Bar graph showing the distribution of the thirty-five participants: Tsotsil (20), Tseltal (10), Ch'ol (5), 2025–2026. Created by the author."
+    alt: "A bar graph under the question in Spanish, “Do you consider yourself to be someone of a Maya linguistic group? If so, which group?” with four categories where the second bar labeled Tsotsil is the highest."
+             
+  - id: mmartinez-fig-2
+    src: figures/inline/mmartinez-fig-2.jpg
+    label: "Fig. 2"
+    caption: "Gran OM & Kloer, Mujer luchando (A woman fighting), 2018. In: A. Gil 2023, ¿A quiénes les habla el zapatismo ahora? EZLN Dossier. Revista de la Universidad de México, no. 903/904, New Epoch: 18."
+    alt: "A colored poster in linocut relief printmaking style featuring a dark haired woman with a bandana covering her face. The text reads in Spanish “A woman fighting, the future of all is changing."
+      
+  - id: mmartinez-fig-3
+    src: figures/inline/mmartinez-fig-3.jpg
+    label: "Fig. 3"
+    caption: "Clere López, *Vaichil ta k'ok'* (Mi sueño en llamas, My burning dream), Chamula, Chiapas, Mexico, 2025. Acrylic on canvas, Courtesy of the artist. Photography credit © Säsäknichim_martinez."
+    alt: "A painting of a woman wearing a pink headscarf and holding books. The books are on fire and labeled “Art, Mathematics, History, Science, How to Succeed in Life."
+           
+  - id: mmartinez-fig-4
+    src: figures/inline/mmartinez-fig-4.png
+    label: "Fig. 4"
+    caption: "Level of education of the collaborators. Bar graph showing: bachelor's degree (20), master's degree (10), doctorate (5), 2025–2026. Created by the author."
+    alt: "A bar graph labeled in Spanish “Level of Studies of the Collaborators.” The category “University” is the highest."    
+               
+  - id: mmartinez-fig-5
+    src: figures/inline/mmartinez-fig-5.png
+    label: "Fig. 5"
+    caption: "Radius of action of contemporary Maya women. Sector diagram showing the distribution of the 35 participants in four areas: Art (15), academia (10), activism (6), politics (4), 2025–2026. Created by the author."
+    alt: "The diagram depicts four interlocking ovals with text. The central oval reads, “Successors of practices and knowledge in their communities” while the three smaller ovals overlapping read, “Academics,” “Artists,” and “Activists."    
+  
+  - id: mmartinez-fig-6
+    src: figures/inline/mmartinez-fig-6.png
+    label: "Fig. 6" 
+    caption: "Occupation of Maya women collaborators. Bar graph showing the occupations: textile art (10), photography (7), painting (7), academia (6), activism (5), 2025–2026. Created by the author."
+    alt: "A bar graph that reads “Occupations.” The three highest bars are “Activist,” “Academic,” and “Artist.” The remaining categories are all one or two in count."    
+         
+  - id: mmartinez-fig-7
+    src: figures/inline/mmartinez-fig-7.jpg 
+    label: "Fig. 7" 
+    caption: "Collective Stsebetik Bolom. Tsotsil women from Huixtán, Zinacantán, and Chamula, 2025. Photography credit © Abraham Gómez Vázquez."
+    alt: "A photograph of a group of women and girls in traditional Maya dress standing with the author in front of artwork."    
+       
+  - id: mmartinez-fig-8
+    src: figures/inline/mmartinez-fig-8.png
+    label: "Fig. 8" 
+    caption: "Elements that represent the contemporary Maya woman or that give her identity. Bar chart showing: Language (30 mentions), textiles (28), ideological positioning (25), cultural practices (22), spirituality (18), 2025–2026. Created by the author."
+    alt: "A pie graph of 11 categories with various attributes listed. The four categories that make up majority of the pie are “Language, 31.4%,” “Textile, 20%,” “Cultural practices, 14.3%,” and “Ideological position, 11.4%."    
+             
+  - id: mmartinez-fig-9
+    src: figures/inline/mmartinez-fig-9.jpg 
+    label: "Fig. 9" 
+    caption: "Säsäknichim Martínez, *El poder de la energía femenina* (The Power of Feminine Energy), Huixtán, Chiapas, México, 2022. Textile intervention, Photography credit © Säsäknichim Martínez."
+    alt: "A photograph of a group of women and girls in traditional Maya dress standing with the author in front of artwork."    
+       

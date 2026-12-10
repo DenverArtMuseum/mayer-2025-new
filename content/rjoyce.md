@@ -10,33 +10,27 @@ Published in 2001, *Gender and Power in Prehispanic Mesoamerica* was (to my know
 
 **Rethinking Gender in Prehispanic Mesoamerica**
 
-In 1990, as part of a symposium at the annual meeting of the American Anthropological Association, I presented a paper with the title “The Construction of Gender in Classic Maya Sculpture.”[^1] Ultimately published in revised form six years later, this paper proposed that images like Yaxchilan Lintel 1 reflect a Maya philosophy that requires shared participation in ceremony by men and women for actions to be ritually effective (fig. 1).[^2] This idea was not something I made up as a scholarly proposition. I found it expressed in the ethnographies I was reading by scholars living in Maya communities and observing everyday life and ritual practices.
+{% figure 'rjoyce-fig-1' 'is-pulled-left' %}
 
-{% figure 'joyce-fig-1' %}
+In 1990, as part of a symposium at the annual meeting of the American Anthropological Association, I presented a paper with the title “The Construction of Gender in Classic Maya Sculpture.”[^1] Ultimately published in revised form six years later, this paper proposed that images like Yaxchilan Lintel 1 reflect a Maya philosophy that requires shared participation in ceremony by men and women for actions to be ritually effective (fig. 1).[^2] This idea was not something I made up as a scholarly proposition. I found it expressed in the ethnographies I was reading by scholars living in Maya communities and observing everyday life and ritual practices.
 
 Anthropologist Nathaniel Tarn and writer Martín Prechtel in their study of Santiago Atitlan wrote that “Atiteco thought conceives of male and female as aspects of one original unit,” where “no unit can be other than both male and female. Certainly, nothing complete, nothing fully fulfilling its function in the world, can be other than this. Thus, a man cannot take office before marriage and all offices have complementary tasks for the husband/wife pair, whether they function together on any given occasion or not.”[^3] Writing about her experiences in Zinacantan, anthropologist Leslie Devereaux explained that “goals can only be achieved (perhaps one should say can best, or most appropriately be achieved) by couples, acting in concert through their complementary work skills.”[^4] Women in Zinacantan had named roles as ritual participants: the Hchik′ pometik tending incense burners, the Hk′el ve′elil presiding over ritual feasts, the Hch′ol vo′ distributing alcoholic beverages, and the Hpachvaneh ve′elil who conserves the knowledge of etiquette and cuisine for ritual feasts.[^5] In the actual performance of rituals, ethnographers described the joint activities of men and women that substantiated the understanding of women’s performance as indispensable for rituals to be effective.
 
-When I was a student, this ethnographic reality seemed distant from the ways archaeologists were conceptualizing Maya society before European invasion. The understanding of ancestral Maya society was in a state of great change, fueled by the long-delayed recognition that Maya writing could be read and that the history written on Maya monuments could open doors to understanding which had previously been walled off. Through her careful reconstructions of genealogies and dynastic succession at Piedras Negras and Yaxchilan, the great art historian Tatiana Proskouriakoff convincingly demonstrated that figures on monuments once considered male priests were noble and royal women.[^6] Suddenly, Classic Maya politics was full of agentive women, like those recorded in rituals of accession to power at Piedras Negras (fig. 2).
+{% figure 'rjoyce-fig-2' 'is-pulled-right' %}
 
-{% figure 'joyce-fig-2' %}
+When I was a student, this ethnographic reality seemed distant from the ways archaeologists were conceptualizing Maya society before European invasion. The understanding of ancestral Maya society was in a state of great change, fueled by the long-delayed recognition that Maya writing could be read and that the history written on Maya monuments could open doors to understanding which had previously been walled off. Through her careful reconstructions of genealogies and dynastic succession at Piedras Negras and Yaxchilan, the great art historian Tatiana Proskouriakoff convincingly demonstrated that figures on monuments once considered male priests were noble and royal women.[^6] Suddenly, Classic Maya politics was full of agentive women, like those recorded in rituals of accession to power at Piedras Negras (fig. 2).
 
 Yet even as these advances were allowing art historians and archaeologists to recognize that both men and women had roles in politics, examples of women as apparent authorities tended to be explained away, described as exceptions to a presumed rule of patrilineal descent and patriarchal power. After art historian Clemency Coggins painstakingly assembled a proposed dynastic succession and genealogy for the rulers of Tikal, archaeologist William Haviland wrote that “the data are consistent with models of ancient Maya sociopolitical organization in which patrilineal descent, stratification, and strong political authority were important.”[^7] Even at the time, that conclusion seemed extraordinary for a proposed genealogy in which the earliest ruler was succeeded by his daughter’s husband, and a male ruler two generations later was succeeded by his daughter. While the earlier royal daughter was not identified as a subject of political art at the time, the later one, nicknamed “Woman of Tikal,” was the subject of Stela 23, depicted on Stela 25, noted in the genealogy of a male ruler on Stela 26, and identified as the occupant of a major tomb, Burial 162. Haviland argued that, despite succession apparently passing through women in four of eleven cases in the reconstructed genealogy, “patrilineal succession was the rule,” and the contrary examples were “no problem for there are few, if any, societies so rigid that they will not suspend the rules when circumstances require it.”[^8] This was the solution: Men in power were consistent with “the rules.” Women were exceptions, no matter how often they were seen in such roles.
 
+{% figuregroup '3' 'rjoyce-fig-3, rjoyce-fig-4, rjoyce-fig-5' %}
+
 This approach to interpretation of political monuments, with all of these troubling ways of making women disappear, was not really an obstacle to the kinds of questions I was pursuing in my own archaeological research at the time. In the Ulua valley of Honduras, we found no carved stone monuments with portraits of political actors or historical inscriptions. Instead, I worked on sites with abundant imagery of women in the form of painted polychrome vessels (fig. 3), figurines (fig. 4), and even close to life-size clay sculptures (fig. 5). Women were shown as participants in ritual, engaged in many of the same kinds of activities that the ethnographies I was reading described: presenting food and drink in special vessels as part of ceremonies, even shown hand in hand with male counterparts to whom they were not visually subordinated (see fig. 4). On the margins, the Ulua valley was less hierarchical than other parts of the Maya world, a place where ritual coordinated social life and efforts by individual families to consolidate power were blocked by the population refusing to accept such centralized authority.
-
-{% figure 'joyce-fig-3' %}
-
-{% figure 'joyce-fig-4' %}
-
-{% figure 'joyce-fig-5' %}
 
 An accident of fate led to me placing the images of women from this region in dialogue with monumental sculpture from Classic Maya cities, leading me to ask how the active roles of women were differentially visible in different media and in distinct political and social settings. The inspiration came with a duty I took on, as an assistant curator at Harvard’s Peabody Museum of Archaeology and Ethnology, for the final editing of Proskouriakoff’s last book, *Maya History*.[^9] To carry out this task, I had to carefully check that all the monuments she described were properly cited, illustrated, and correctly identified. This led me to read reports from Maya sites that I might never have grappled with otherwise. In the process, I realized that monuments and the small scale, apparently everyday images in clay found at sites in Guatemala, Belize, and Mexico, were telling a complex story about women in Maya society. In understanding these images, I relied on a process of comparison across domains of art and between works created and used in different social settings, juxtaposing the hierarchical societies of the central Maya lowlands with the less hierarchical ones where I worked in Honduras and, in each area, comparing imagery of women used by the wider population to those created for the small class of noble and ruling families.
 
+{% figuregroup '2' 'rjoyce-fig-6, rjoyce-fig-7' %}
+
 The first product of this new line of thinking was a conference paper, “Classic Maya Images of Gender and Labor,” presented at the first Conference on Women in Archaeology held at Appalachian State University in 1991. Sparingly illustrated with reconstruction drawings of figures from a pair of stelae, one now identified as Lady K′abel of Waka′ (fig. 6), this paper linked archaeological examples to historic sources from sixteenth century Yucatan to begin exploring the differences in visibility of women’s contributions to Maya society. In this first exploration of the topic, I pointed to the way that Classic Maya monumental art, the communication medium of the ruling families and nobility, de-emphasized everything from bodily sexual differences to differences in action in order to represent the power of noble families resulting from unified action. Then, in a few short paragraphs, I summarized differences in the actions of women and men shown on painted vessels and in figurines. I noted that women were depicted weaving (fig. 7), grinding corn, and presenting food in pots, activities that at first glance might seem simply like domestic support labor and that had previously been described as “genre figures.” Linking the clay and carved stone objects, I argued that the products of women’s labor were critical in the ritual economy of Maya people. This was reflected in the presentation of products of feminine labor in the otherwise unified monumental images. On monuments, noble women held bundles wrapped in cloth that small clay sculptures showed being woven by feminine figures. Women held out bowls containing offerings or ritual implements on monuments; in smaller scale images, the vessels they offered contained foods like those consumed at social ceremonies. I argued that the bundles and bowls pointed to women’s work and that the work women did was not simply support but necessary for the completion of social ceremonies.[^10] This built on another insight from ethnographic research at Zinacantan: that “male labour produces the raw materials, and female labour transforms them into objects of use and consumption.”[^11] By showing the moment when products of women’s labor were incorporated in shared ceremonial action, monuments presented unified noble action without including recognition of women’s specific, critical contributions.
-
-{% figure 'joyce-fig-6' %}
-
-{% figure 'joyce-fig-7' %}
 
 **Interpreting Images: Methods and Theories**
 
@@ -50,9 +44,9 @@ Classic Maya monumental sculptures present images and texts together. As example
 
 Intertextuality was not limited to this kind of interpretation of image by text. Hanks used the term “contiguity” to describe the way different representational elements relate to each other in spatial relations, just as Proskouriakoff identified groups of monuments at Piedras Negras as pertaining to the lifetime of one ruler. Contiguity establishes an intertextuality between monuments near each other. Finally, Hanks described an intertextual relationship that could exist when a system of representation was derived from another. This line of thinking encouraged me to examine the intertextuality between the living performance of ritual and the embodiment of ritual performance in three distinct visual channels: monumental sculpture, polychrome painted vessels, and three-dimensional modeled clay figures. Intertextuality did not require or predict that different media would follow the same conventions; instead, it asked how differences among them worked.[^16]
 
-Hanks endorsed using a semiotic approach to Maya writing rooted in the work of American philosopher Charles Sanders Peirce, a suggestion that became a central part of my approach to understanding visual materials.[^17] As Veerendra Lele writes, for Peirce, signs “represent an aspect of the object to another sign/mind/interpretant.”[^18] Every sign has the potential to signify arbitrarily (symbolically), iconically (by resemblance), or indexically (by a relationship of connection). From a Peircean perspective, the connection between bowls held by noble women in monumental art and the bowls held by feminine figurines is indexical; the bowl points to the context of shared meals. The equation is of course dependent on iconicity: The bowls held by noblewomen on monuments have a particular shape that links them by resemblance not to cooking or some other step in food preparation but to serving (fig. 8). The vessels perched atop the heads of figurines from the Ulua valley are two-handled brewing jars whose sherds are a major part of the detritus from feasting, thus linking the women to serving drink (fig. 9). Intertextuality allowed me to interpret images like these in relation to the activities of people in each social setting, but each social setting placed different emphases on activities so the meanings are not reducible to a single interpretation.
+{% figuregroup '2' 'rjoyce-fig-8, rjoyce-fig-9' %}
 
-{% figure 'joyce-fig-8' %}
+Hanks endorsed using a semiotic approach to Maya writing rooted in the work of American philosopher Charles Sanders Peirce, a suggestion that became a central part of my approach to understanding visual materials.[^17] As Veerendra Lele writes, for Peirce, signs “represent an aspect of the object to another sign/mind/interpretant.”[^18] Every sign has the potential to signify arbitrarily (symbolically), iconically (by resemblance), or indexically (by a relationship of connection). From a Peircean perspective, the connection between bowls held by noble women in monumental art and the bowls held by feminine figurines is indexical; the bowl points to the context of shared meals. The equation is of course dependent on iconicity: The bowls held by noblewomen on monuments have a particular shape that links them by resemblance not to cooking or some other step in food preparation but to serving (fig. 8). The vessels perched atop the heads of figurines from the Ulua valley are two-handled brewing jars whose sherds are a major part of the detritus from feasting, thus linking the women to serving drink (fig. 9). Intertextuality allowed me to interpret images like these in relation to the activities of people in each social setting, but each social setting placed different emphases on activities so the meanings are not reducible to a single interpretation.
 
 One more step was necessary before I had the tools required to write *Gender and Power*. It was a methodological step, one that rested on an understanding of feminist and queer theory. It began with my unease about the way that different figures were identified as depictions of men and women. At the time that I began to explore aspects of gender in Mesoamerican societies, the standard anthropological view was that sex and gender were separate: sex biological and gender a cultural construal of sex. I began to question that view in my first conference presentations, where one of the repeated issues raised was how we could be sure that people identified by costume and hair treatment conformed to a defined sexual category. At the 1991 Boone conference, archaeologist Cheryl Claassen pointed me to a key resource, the work of Judith Butler, a gender studies scholar who popularized the notion of the performative nature of gender and sex. Claassen argued, following Butler, that “both gender and sex are culturally determined . . . there is no point in distinguishing these terms,” and quoted Butler: “Perhaps \[sex\] was always already gender, with the consequence that the distinction between sex and gender turns out to be no distinction at all.”[^19]
 
@@ -77,72 +71,6 @@ In the final chapter of *Gender and Power*, I returned to the models of internal
 My path to pursue these questions took me away from the study of the Classic Maya to explorations of Formative Mesoamerican villages and the ways sexual subjectivities were represented in clay figurines centuries before the first Maya monuments were carved. I expected there to be a flowering of work on the richness of embodied experiences among the ancient Maya that might include perspectives broadening what we understand about women’s lives in the past. I rooted my expectation in the implications that Butler’s frameworks had for analysis. There was reason to feel encouraged; a year after *Gender and Power* was published, Matthew Looper’s essay explicitly asking about the possible existence of genders beyond the binary among the Maya was included in an important volume about Maya women.[^31] Yet the gender binary, and essentializing maleness and femaleness in ways that emerge from European gender ideologies, remains stubbornly common in analyses.
 
 A critical step in decolonizing scholarship is to acknowledge that the gender binary was a tool of control mobilized during colonization. I know it is critical because, today, I am most often asked to speak about the existence of sex beyond the binary in Mesoamerican gender systems. Future scholars can help provide ways for contemporary descendants to find connections with the constructions of their ancestral past that academics offer.
-
-**Bibliography**
-
-Ardren, Traci, ed. *Ancient Maya Women*. AltaMira, 2002.
-
-Barthes, Roland. *Image-Music-Text*. Noonday Press. 1977.
-
-Butler, Judith. *Gender Trouble: Feminism and the Subversion of Identity*. Routledge, 1990.
-
-Butler, Judith. *Bodies that Matter: On the Discursive Limits of 'Sex'.* Routledge, 1993.
-
-Claassen, Cheryl. "Questioning Gender: An Introduction." In *Exploring Gender Through Archaeology: Selected Papers from the 1991 Boone Conference*, edited by Cheryl Claessen. Prehistory Press, 1992.
-
-Coggins, Clemency C. "Painting and Drawing Styles at Tikal: An Historical and Iconographic Reconstruction." PhD diss., Harvard University, 1975.
-
-Devereaux, Leslie. "Gender Difference and Relations of Inequality in Zinacantan." In *Dealing with Inequality*, edited by Marilyn Strathern. Cambridge, 1987.
-
-Hanks, William F. "Word and Image in a Semiotic Perspective." In *Word and Image in Maya Culture: Explorations in Language, Writing, and Representation*, edited by W. F. Hanks and D. S. Rice. University of Utah Press, 1989.
-
-Haviland, William A. "Dynastic Genealogies from Tikal, Guatemala: Implications for Descent and Political Organization." *American Antiquity,* 42 (1977): 61–7.
-
-Joyce, Rosemary A. "Classic Maya Images of Gender and Labor." In *Exploring Gender Through Archaeology: Selected Papers from the 1991 Boone Conference*, edited by Cheryl Claessen. Prehistory Press, 1992.
-
-Joyce, Rosemary A. "Women's Work: Images of Production and Reproduction in Prehispanic Southern Central America." *Current Anthropology* 34, no. 3 (1993): 255–74.
-
-Joyce, Rosemary A. "The Construction of Gender in Classic Maya Monuments." In *Gender in Archaeology: Essays in Research and Practice*, edited by Rita Wright. University of Pennsylvania Press, 1996.
-
-Joyce, Rosemary A. "Performing the Body in Prehispanic Central America." *RES: Anthropology and Aesthetics* 33 (1998): 147–65.
-
-Joyce, Rosemary A. "A Precolumbian Gaze: Male Sexuality Among the Ancient Maya." In *Archaeologies of Sexuality*, edited by Barbara Voss and Robert Schmidt. Routledge, 2000.
-
-Joyce, Rosemary A. *Gender and Power in Prehispanic Mesoamerica*. University of Texas Press, 2001a.
-
-Joyce, Rosemary A. "Negotiating Sex and Gender in Classic Maya Society." In *Gender in Pre-Hispanic America*, edited by Cecelia Klein. Dumbarton Oaks, 2001b.
-
-Joyce, Rosemary A. "Beauty, Sexuality, Body Ornamentation and Gender in Ancient Mesoamerica." In *In Pursuit of Gender*, edited by Sarah Nelson and Myriam Rosen-Ayalon. AltaMira Press, 2002a.
-
-Joyce, Rosemary A. "Desiring Women: Classic Maya Sexualities." In *Ancient Maya Gender Identity and Relations*, edited by Lowell Gustafson and Amelia Trevelyan. Bergin & Garvey, 2002b.
-
-Joyce, Rosemary A. "Figurines, Meaning, and Meaning-making in Early Mesoamerica. In *Material Beginnings: A Global Prehistory of Figurative Representation*, edited by Colin Renfrew and Iain Morley. McDonald Institute for Archaeological Research, 2007.
-
-Joyce, Rosemary A. "Disentangling Iconography in Borderlands: Nonhuman Actors and Authority in Honduran Classic Polychromes." *Boletín del Museo Chileno de Arte Precolombino* 29, no. 2 (2024): 96–114.
-
-Lele, Veerendra P. "Material Habits, Identity, Semeiotic." *Journal of Social Archaeology* 6 (2006): 48–70.
-
-Looper, Matthew. "Women-Men (and Men-Women): Classic Maya Rulers and the Third Gender." In *Ancient Maya Women*, edited by T. Ardren. AltaMira. 2002.
-
-Navarro-Farr, Olivia C., Mary Kate Kelly, Michelle Rich, and Griselda Pérez Robles. "Expanding the Canon: Lady K'abel the *Ix Kalooomte'* and the Political Narratives of Classic Maya Queens." *Feminist Anthropology* 1 (2020): 38–55.
-
-Parpal Cabanes, Esther, and Zoraida Raimúndez Ares. "Las mujeres de Uhx Te' K'uh en la corte palencana: Una nueva aproximación a través de sus representaciones." *Boletín Chileño de Arte Precolombino* 29, no. 1 (2024): 134–53.
-
-Ponce, Jocelyne M., Marcello Canuto, Tomás Barrientos Q., Erin Patterson, David Stuart and Caroline Parris. "Weaving Political Threads: A Local Noble Woman at the Lowland Maya Site of La Corona." *Journal of Field Archaeology* 51, no. 2 (2026): 129–42.
-
-Proskouriakoff, Tatiana. "Historical Implications of a Pattern of Dates at Piedras Negras, Guatemala." *American Antiquity* 25 (1960): 454–75.
-
-Proskouriakoff, Tatiana. "Historical Data in the Inscriptions of Yaxchilan, Part I: The Reign of Shield-Jaguar." *Estudios de Cultura Maya* III (1963): 149–67.
-
-Proskouriakoff, Tatiana. "Historical Data in the Inscriptions of Yaxchilan, Part II: The Reigns of Bird-Jaguar and his Successors." *Estudios de Cultura Maya* IV (1964): 177–201.
-
-Proskouriakoff, Tatiana. *Maya History*. University of Texas Press, 1993.
-
-Reese-Taylor, Kathryn, Peter Mathews, Julia Guernsey, and Marlene Fritzler. "Warrior Queens Among the Classic Maya." In *Blood and Beauty: Organized Violence in the Art and Archaeology of Mesoamerica and Central America*, edited by Heather Orr and Rex Koontz. Cotsen Institute of Archaeology, 2009.
-
-Tarn, Nathaniel, and Martin Prechtel. "Constant Inconstancy: The Feminine Principal in Atiteco Mythology." In *Symbol and Meaning Beyond the Closed Community,* edited by Gary Gossen. Institute for Mesoamerican Studies, 1986.
-
-Vogt, Evon. *Zincantan.* Harvard University Press, 1969.
 
 [^1]: 89th Annual Meeting of the American Anthropological Association, November 28–December 2, 1990, New Orleans, Lousiana.
 
